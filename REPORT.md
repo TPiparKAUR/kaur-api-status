@@ -1,6 +1,6 @@
 # Keskkonnaagentuuri API-de seisundiraport
 
-Koostatud: **2026-11-18 04:54** (EET/EEST) · jälgitavaid otspunkte: **42** · kontrollikirjeid viimase 31 päeva jooksul: **6048**
+Koostatud: **2026-11-18 13:40** (EET/EEST) · jälgitavaid otspunkte: **42** · kontrollikirjeid viimase 31 päeva jooksul: **6006**
 
 Hetkeseis — KORRAS: **42**
 
@@ -8,95 +8,95 @@ Hetkeseis — KORRAS: **42**
 
 | Otspunkt | Seisund | Vastus | Andmete vanus | Viimane kontroll | Märkus |
 |---|---|---|---|---|---|
-| `eelis`<br><sub>EELIS andmestikud</sub> | **KORRAS** | 420 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-assessment-units`<br><sub>EstModel: Hindamisüksused</sub> | **KORRAS** | 200 · 715 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-countries`<br><sub>EstModel: Riigid</sub> | **KORRAS** | 200 · 507 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-districts`<br><sub>EstModel: Vesikonnad</sub> | **KORRAS** | 200 · 577 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-rivers`<br><sub>EstModel: Vooluveekogud</sub> | **KORRAS** | 200 · 939 ms | - | 2026-11-18 04:53 | body truncated at 262144 bytes, parse skipped |
-| `estmodel-stations`<br><sub>EstModel: Seirejaamad</sub> | **KORRAS** | 200 · 627 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-subdistricts`<br><sub>EstModel: Alamvesikonnad</sub> | **KORRAS** | 200 · 463 ms | - | 2026-11-18 04:53 |  |
-| `estmodel-water-outlets`<br><sub>EstModel: Väljalasud</sub> | **KORRAS** | 200 · 836 ms | - | 2026-11-18 04:53 | body truncated at 262144 bytes, parse skipped |
-| `f-hydroseire`<br><sub>Hüdroloogiliste seireandmete aegread</sub> | **KORRAS** | 200 · 412 ms | - | 2026-11-18 04:53 |  |
-| `f-keskkonnaseire`<br><sub>Keskkonnaseire avaandmete andmeteenused</sub> | **KORRAS** | 200 · 461 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-element`<br><sub>f_kliima_element</sub> | **KORRAS** | 200 · 437 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-jaam-vaatlus`<br><sub>Kliima: jaamade metaandmed ja elementide mõõtmisperioodid Climate: station metadata and element measurement periods</sub> | **KORRAS** | 200 · 435 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-kuu`<br><sub>Kliima: kuuandmed Climate: monthly data</sub> | **KORRAS** | 200 · 449 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-minut`<br><sub>Kliima: 10-minuti andmed Climate: 10-minute data</sub> | **KORRAS** | 200 · 548 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-paev`<br><sub>Kliima: ööpäevaandmed Climate: daily data</sub> | **KORRAS** | 200 · 522 ms | - | 2026-11-18 04:53 |  |
-| `f-kliima-tund`<br><sub>Kliima: tunniandmed  Climate: hourly data</sub> | **KORRAS** | 200 · 532 ms | - | 2026-11-18 04:53 |  |
-| `hydroseire`<br><sub>Hüdroloogiline seire, veetase 2023-01-02</sub> | **KORRAS** | 200 · 945 ms | - | 2026-11-18 04:54 |  |
-| `ilmateenistus-hoiatused-rss`<br><sub>Ilmateenistus: hoiatuste RSS</sub> | **KORRAS** | 200 · 1184 ms | - | 2026-11-18 04:54 |  |
-| `ilmateenistus-hoiatused-xml`<br><sub>Ilmateenistus: hoiatused XML</sub> | **KORRAS** | 200 · 1173 ms | - | 2026-11-18 04:54 |  |
-| `ilmateenistus-juur`<br><sub>Ilmateenistus: teenuse juur</sub> | **KORRAS** | 200 · 1268 ms | - | 2026-11-18 04:54 |  |
-| `ilmateenistus-prognoos-xml`<br><sub>Ilmateenistus: Eesti prognoos XML</sub> | **KORRAS** | 200 · 1188 ms | - | 2026-11-18 04:54 |  |
-| `ilmateenistus-vaatlusandmed-xml`<br><sub>Ilmateenistus: Eesti vaatlusandmed XML</sub> | **KORRAS** | 200 · 1069 ms | - | 2026-11-18 04:54 |  |
-| `kaia-items-query`<br><sub>KAIA dokumentide metaandmete päring</sub> | **KORRAS** | 200 · 644 ms | - | 2026-11-18 04:54 |  |
-| `kaia-lists-active`<br><sub>KAIA aktiivse valikuhierarhia metaandmed</sub> | **KORRAS** | 200 · 693 ms | - | 2026-11-18 04:54 |  |
-| `kaia-lists-archive`<br><sub>KAIA arhiivi valikuhierarhia metaandmed</sub> | **KORRAS** | 200 · 847 ms | - | 2026-11-18 04:54 |  |
-| `kaia-swagger`<br><sub>KAIA OpenAPI teenusekirjeldus</sub> | **KORRAS** | 200 · 703 ms | - | 2026-11-18 04:54 |  |
-| `kaia-vaated`<br><sub>KAIA avaandmete failivaated</sub> | **KORRAS** | 655 ms | - | 2026-11-18 04:54 |  |
-| `kese-juur`<br><sub>KESE: teenuse juur</sub> | **KORRAS** | 200 · 702 ms | - | 2026-11-18 04:54 |  |
-| `keskkonnaandmed-root`<br><sub>Juur-URL, OpenAPI teenusekirjeldus</sub> | **KORRAS** | 200 · 914 ms | - | 2026-11-18 04:54 | body truncated at 65536 bytes, parse skipped |
-| `keskkonnaseire`<br><sub>Keskkonnaseire, programm PR0127 aastal 2021</sub> | **KORRAS** | 200 · 2295 ms | - | 2026-11-18 04:54 |  |
-| `kliima-element`<br><sub>Kliima elementide metaandmed</sub> | **KORRAS** | 200 · 399 ms | - | 2026-11-18 04:54 |  |
-| `kliima-jaam-vaatlus`<br><sub>Kliima vaatlusjaamade metaandmed</sub> | **KORRAS** | 200 · 400 ms | - | 2026-11-18 04:54 |  |
-| `kliima-kuu`<br><sub>Kliima kuu andmed</sub> | **KORRAS** | 200 · 420 ms | - | 2026-11-18 04:54 |  |
-| `kliima-minut`<br><sub>Kliima 10-minuti andmed</sub> | **KORRAS** | 200 · 401 ms | - | 2026-11-18 04:54 |  |
-| `kliima-paev`<br><sub>Kliima ööpäeva andmed, Ruhnu ja Kihnu õhuniiskus 2023</sub> | **KORRAS** | 200 · 449 ms | - | 2026-11-18 04:54 |  |
-| `kliima-paev-nimefilter`<br><sub>Kliima ööpäeva andmed, Võru 2006 (like-filter ja sortimine)</sub> | **KORRAS** | 200 · 451 ms | - | 2026-11-18 04:54 |  |
-| `kliima-tund`<br><sub>Kliima tunniandmed</sub> | **KORRAS** | 200 · 447 ms | - | 2026-11-18 04:54 |  |
-| `kytus-bunkering-company`<br><sub>Kütuseseire: ettevõtted</sub> | **KORRAS** | 200 · 643 ms | - | 2026-11-18 04:54 |  |
-| `kytus-monitoring`<br><sub>Kütuseseire: seireandmed</sub> | **KORRAS** | 200 · 558 ms | - | 2026-11-18 04:54 |  |
-| `kytus-source-of-pollution`<br><sub>Kütuseseire: heiteallikad</sub> | **KORRAS** | 200 · 562 ms | - | 2026-11-18 04:54 |  |
-| `pakis-opendata`<br><sub>PAKIS: pakendijäätmete avaandmed</sub> | **KORRAS** | 200 · 599 ms | - | 2026-11-18 04:54 |  |
-| `proto-opendata`<br><sub>PROTO: probleemtoodete avaandmed</sub> | **KORRAS** | 200 · 585 ms | - | 2026-11-18 04:54 |  |
+| `eelis`<br><sub>EELIS andmestikud</sub> | **KORRAS** | 482 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-assessment-units`<br><sub>EstModel: Hindamisüksused</sub> | **KORRAS** | 200 · 882 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-countries`<br><sub>EstModel: Riigid</sub> | **KORRAS** | 200 · 737 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-districts`<br><sub>EstModel: Vesikonnad</sub> | **KORRAS** | 200 · 698 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-rivers`<br><sub>EstModel: Vooluveekogud</sub> | **KORRAS** | 200 · 1103 ms | - | 2026-11-18 13:39 | body truncated at 262144 bytes, parse skipped |
+| `estmodel-stations`<br><sub>EstModel: Seirejaamad</sub> | **KORRAS** | 200 · 792 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-subdistricts`<br><sub>EstModel: Alamvesikonnad</sub> | **KORRAS** | 200 · 673 ms | - | 2026-11-18 13:39 |  |
+| `estmodel-water-outlets`<br><sub>EstModel: Väljalasud</sub> | **KORRAS** | 200 · 1244 ms | - | 2026-11-18 13:39 | body truncated at 262144 bytes, parse skipped |
+| `f-hydroseire`<br><sub>Hüdroloogiliste seireandmete aegread</sub> | **KORRAS** | 200 · 473 ms | - | 2026-11-18 13:39 |  |
+| `f-keskkonnaseire`<br><sub>Keskkonnaseire avaandmete andmeteenused</sub> | **KORRAS** | 200 · 485 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-element`<br><sub>f_kliima_element</sub> | **KORRAS** | 200 · 476 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-jaam-vaatlus`<br><sub>Kliima: jaamade metaandmed ja elementide mõõtmisperioodid Climate: station metadata and element measurement periods</sub> | **KORRAS** | 200 · 474 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-kuu`<br><sub>Kliima: kuuandmed Climate: monthly data</sub> | **KORRAS** | 200 · 476 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-minut`<br><sub>Kliima: 10-minuti andmed Climate: 10-minute data</sub> | **KORRAS** | 200 · 492 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-paev`<br><sub>Kliima: ööpäevaandmed Climate: daily data</sub> | **KORRAS** | 200 · 495 ms | - | 2026-11-18 13:39 |  |
+| `f-kliima-tund`<br><sub>Kliima: tunniandmed  Climate: hourly data</sub> | **KORRAS** | 200 · 476 ms | - | 2026-11-18 13:39 |  |
+| `hydroseire`<br><sub>Hüdroloogiline seire, veetase 2023-01-02</sub> | **KORRAS** | 200 · 821 ms | - | 2026-11-18 13:39 |  |
+| `ilmateenistus-hoiatused-rss`<br><sub>Ilmateenistus: hoiatuste RSS</sub> | **KORRAS** | 200 · 1377 ms | - | 2026-11-18 13:39 |  |
+| `ilmateenistus-hoiatused-xml`<br><sub>Ilmateenistus: hoiatused XML</sub> | **KORRAS** | 200 · 1329 ms | - | 2026-11-18 13:39 |  |
+| `ilmateenistus-juur`<br><sub>Ilmateenistus: teenuse juur</sub> | **KORRAS** | 200 · 1313 ms | - | 2026-11-18 13:39 |  |
+| `ilmateenistus-prognoos-xml`<br><sub>Ilmateenistus: Eesti prognoos XML</sub> | **KORRAS** | 200 · 1299 ms | - | 2026-11-18 13:39 |  |
+| `ilmateenistus-vaatlusandmed-xml`<br><sub>Ilmateenistus: Eesti vaatlusandmed XML</sub> | **KORRAS** | 200 · 1489 ms | - | 2026-11-18 13:39 |  |
+| `kaia-items-query`<br><sub>KAIA dokumentide metaandmete päring</sub> | **KORRAS** | 200 · 603 ms | - | 2026-11-18 13:39 |  |
+| `kaia-lists-active`<br><sub>KAIA aktiivse valikuhierarhia metaandmed</sub> | **KORRAS** | 200 · 832 ms | - | 2026-11-18 13:39 |  |
+| `kaia-lists-archive`<br><sub>KAIA arhiivi valikuhierarhia metaandmed</sub> | **KORRAS** | 200 · 797 ms | - | 2026-11-18 13:39 |  |
+| `kaia-swagger`<br><sub>KAIA OpenAPI teenusekirjeldus</sub> | **KORRAS** | 200 · 683 ms | - | 2026-11-18 13:39 |  |
+| `kaia-vaated`<br><sub>KAIA avaandmete failivaated</sub> | **KORRAS** | 810 ms | - | 2026-11-18 13:39 |  |
+| `kese-juur`<br><sub>KESE: teenuse juur</sub> | **KORRAS** | 200 · 771 ms | - | 2026-11-18 13:39 |  |
+| `keskkonnaandmed-root`<br><sub>Juur-URL, OpenAPI teenusekirjeldus</sub> | **KORRAS** | 200 · 909 ms | - | 2026-11-18 13:39 | body truncated at 65536 bytes, parse skipped |
+| `keskkonnaseire`<br><sub>Keskkonnaseire, programm PR0127 aastal 2021</sub> | **KORRAS** | 200 · 2743 ms | - | 2026-11-18 13:39 |  |
+| `kliima-element`<br><sub>Kliima elementide metaandmed</sub> | **KORRAS** | 200 · 482 ms | - | 2026-11-18 13:40 |  |
+| `kliima-jaam-vaatlus`<br><sub>Kliima vaatlusjaamade metaandmed</sub> | **KORRAS** | 200 · 490 ms | - | 2026-11-18 13:40 |  |
+| `kliima-kuu`<br><sub>Kliima kuu andmed</sub> | **KORRAS** | 200 · 492 ms | - | 2026-11-18 13:40 |  |
+| `kliima-minut`<br><sub>Kliima 10-minuti andmed</sub> | **KORRAS** | 200 · 476 ms | - | 2026-11-18 13:40 |  |
+| `kliima-paev`<br><sub>Kliima ööpäeva andmed, Ruhnu ja Kihnu õhuniiskus 2023</sub> | **KORRAS** | 200 · 514 ms | - | 2026-11-18 13:40 |  |
+| `kliima-paev-nimefilter`<br><sub>Kliima ööpäeva andmed, Võru 2006 (like-filter ja sortimine)</sub> | **KORRAS** | 200 · 501 ms | - | 2026-11-18 13:40 |  |
+| `kliima-tund`<br><sub>Kliima tunniandmed</sub> | **KORRAS** | 200 · 495 ms | - | 2026-11-18 13:40 |  |
+| `kytus-bunkering-company`<br><sub>Kütuseseire: ettevõtted</sub> | **KORRAS** | 200 · 731 ms | - | 2026-11-18 13:40 |  |
+| `kytus-monitoring`<br><sub>Kütuseseire: seireandmed</sub> | **KORRAS** | 200 · 782 ms | - | 2026-11-18 13:40 |  |
+| `kytus-source-of-pollution`<br><sub>Kütuseseire: heiteallikad</sub> | **KORRAS** | 200 · 750 ms | - | 2026-11-18 13:40 |  |
+| `pakis-opendata`<br><sub>PAKIS: pakendijäätmete avaandmed</sub> | **KORRAS** | 200 · 722 ms | - | 2026-11-18 13:40 |  |
+| `proto-opendata`<br><sub>PROTO: probleemtoodete avaandmed</sub> | **KORRAS** | 200 · 726 ms | - | 2026-11-18 13:40 |  |
 
 ## Käideldavus
 
 | Otspunkt | 24 h | 7 päeva | 30 päeva |
 |---|---|---|---|
-| `eelis` | 100.0 % <sub>(n=4)</sub> | 92.3 % <sub>(n=26)</sub> | 96.4 % <sub>(n=137)</sub> |
-| `estmodel-assessment-units` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-countries` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-districts` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-rivers` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-stations` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-subdistricts` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `estmodel-water-outlets` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 100.0 % <sub>(n=137)</sub> |
-| `f-hydroseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-keskkonnaseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-element` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-jaam-vaatlus` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-kuu` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-minut` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-paev` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `f-kliima-tund` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `hydroseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `ilmateenistus-hoiatused-rss` | 100.0 % <sub>(n=4)</sub> | 76.9 % <sub>(n=26)</sub> | 73.7 % <sub>(n=137)</sub> |
-| `ilmateenistus-hoiatused-xml` | 100.0 % <sub>(n=4)</sub> | 76.9 % <sub>(n=26)</sub> | 73.7 % <sub>(n=137)</sub> |
-| `ilmateenistus-juur` | 100.0 % <sub>(n=4)</sub> | 92.3 % <sub>(n=26)</sub> | 88.3 % <sub>(n=137)</sub> |
-| `ilmateenistus-prognoos-xml` | 100.0 % <sub>(n=4)</sub> | 80.8 % <sub>(n=26)</sub> | 75.9 % <sub>(n=137)</sub> |
-| `ilmateenistus-vaatlusandmed-xml` | 100.0 % <sub>(n=4)</sub> | 80.8 % <sub>(n=26)</sub> | 76.6 % <sub>(n=137)</sub> |
-| `kaia-items-query` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kaia-lists-active` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kaia-lists-archive` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kaia-swagger` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kaia-vaated` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kese-juur` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `keskkonnaandmed-root` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `keskkonnaseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-element` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-jaam-vaatlus` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-kuu` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-minut` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-paev` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-paev-nimefilter` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kliima-tund` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=26)</sub> | 97.8 % <sub>(n=137)</sub> |
-| `kytus-bunkering-company` | 100.0 % <sub>(n=4)</sub> | 65.4 % <sub>(n=26)</sub> | 61.3 % <sub>(n=137)</sub> |
-| `kytus-monitoring` | 100.0 % <sub>(n=4)</sub> | 50.0 % <sub>(n=26)</sub> | 55.5 % <sub>(n=137)</sub> |
-| `kytus-source-of-pollution` | 100.0 % <sub>(n=4)</sub> | 76.9 % <sub>(n=26)</sub> | 64.2 % <sub>(n=137)</sub> |
-| `pakis-opendata` | 100.0 % <sub>(n=4)</sub> | 53.8 % <sub>(n=26)</sub> | 58.4 % <sub>(n=137)</sub> |
-| `proto-opendata` | 100.0 % <sub>(n=4)</sub> | 61.5 % <sub>(n=26)</sub> | 59.9 % <sub>(n=137)</sub> |
+| `eelis` | 100.0 % <sub>(n=4)</sub> | 92.0 % <sub>(n=25)</sub> | 96.3 % <sub>(n=136)</sub> |
+| `estmodel-assessment-units` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-countries` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-districts` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-rivers` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-stations` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-subdistricts` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `estmodel-water-outlets` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 100.0 % <sub>(n=136)</sub> |
+| `f-hydroseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-keskkonnaseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-element` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-jaam-vaatlus` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-kuu` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-minut` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-paev` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `f-kliima-tund` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `hydroseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `ilmateenistus-hoiatused-rss` | 100.0 % <sub>(n=4)</sub> | 80.0 % <sub>(n=25)</sub> | 74.3 % <sub>(n=136)</sub> |
+| `ilmateenistus-hoiatused-xml` | 100.0 % <sub>(n=4)</sub> | 80.0 % <sub>(n=25)</sub> | 74.3 % <sub>(n=136)</sub> |
+| `ilmateenistus-juur` | 100.0 % <sub>(n=4)</sub> | 92.0 % <sub>(n=25)</sub> | 88.2 % <sub>(n=136)</sub> |
+| `ilmateenistus-prognoos-xml` | 100.0 % <sub>(n=4)</sub> | 84.0 % <sub>(n=25)</sub> | 76.5 % <sub>(n=136)</sub> |
+| `ilmateenistus-vaatlusandmed-xml` | 100.0 % <sub>(n=4)</sub> | 84.0 % <sub>(n=25)</sub> | 76.5 % <sub>(n=136)</sub> |
+| `kaia-items-query` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kaia-lists-active` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kaia-lists-archive` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kaia-swagger` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kaia-vaated` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kese-juur` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `keskkonnaandmed-root` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `keskkonnaseire` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-element` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-jaam-vaatlus` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-kuu` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-minut` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-paev` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-paev-nimefilter` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kliima-tund` | 100.0 % <sub>(n=4)</sub> | 100.0 % <sub>(n=25)</sub> | 97.8 % <sub>(n=136)</sub> |
+| `kytus-bunkering-company` | 100.0 % <sub>(n=4)</sub> | 68.0 % <sub>(n=25)</sub> | 61.8 % <sub>(n=136)</sub> |
+| `kytus-monitoring` | 100.0 % <sub>(n=4)</sub> | 52.0 % <sub>(n=25)</sub> | 56.6 % <sub>(n=136)</sub> |
+| `kytus-source-of-pollution` | 100.0 % <sub>(n=4)</sub> | 80.0 % <sub>(n=25)</sub> | 64.7 % <sub>(n=136)</sub> |
+| `pakis-opendata` | 100.0 % <sub>(n=4)</sub> | 60.0 % <sub>(n=25)</sub> | 58.8 % <sub>(n=136)</sub> |
+| `proto-opendata` | 100.0 % <sub>(n=4)</sub> | 64.0 % <sub>(n=25)</sub> | 61.0 % <sub>(n=136)</sub> |
 
 ## Katkestused
 
@@ -202,7 +202,7 @@ Hetkeseis — KORRAS: **42**
 | 2026-11-05 04:49 | 2026-11-06 09:25 | 1 p 4 h | `kytus-source-of-pollution` | MAAS | http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class="no-js ie6 oldi |
 | 2026-11-05 04:49 | 2026-11-06 09:25 | 1 p 4 h | `kytus-monitoring` | MAAS | http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class="no-js ie6 oldi |
 | 2026-11-05 04:49 | 2026-11-05 12:53 | 8 h 4 min | `ilmateenistus-vaatlusandmed-xml` | MAAS | http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class="no-js ie6 oldi |
-| … | | | | | _ja veel 251 katkestust_ |
+| … | | | | | _ja veel 249 katkestust_ |
 
 ## Hoiatused
 
