@@ -1,11 +1,11 @@
 {
  "availability": {
-  "checks_24h": 126,
+  "checks_24h": 168,
   "checks_7d": 1092,
-  "d7": 92.67,
+  "d7": 93.04,
   "h24": 100.0,
-  "ok_24h": 126,
-  "ok_7d": 1012
+  "ok_24h": 168,
+  "ok_7d": 1016
  },
  "cadence": {
   "days": 7.0,
@@ -17,7 +17,6 @@
   "runs": 26
  },
  "chart_dates": [
-  "2026-10-18",
   "2026-10-19",
   "2026-10-20",
   "2026-10-21",
@@ -47,24 +46,17 @@
   "2026-11-14",
   "2026-11-15",
   "2026-11-16",
-  "2026-11-17"
+  "2026-11-17",
+  "2026-11-18"
  ],
  "chart_days": 30,
  "daily": [
   {
-   "avail_pct": 97.62,
-   "checks": 42,
-   "date": "2026-10-18",
-   "ok": 41,
-   "p50_ms": 623,
-   "p95_ms": 1655
-  },
-  {
-   "avail_pct": 90.87,
-   "checks": 252,
+   "avail_pct": 89.05,
+   "checks": 210,
    "date": "2026-10-19",
-   "ok": 229,
-   "p50_ms": 570,
+   "ok": 187,
+   "p50_ms": 596,
    "p95_ms": 1570
   },
   {
@@ -298,23 +290,23 @@
    "ok": 126,
    "p50_ms": 565,
    "p95_ms": 1507
+  },
+  {
+   "avail_pct": 100.0,
+   "checks": 42,
+   "date": "2026-11-18",
+   "ok": 42,
+   "p50_ms": 577,
+   "p95_ms": 1188
   }
  ],
  "daily_kaia": [
   {
    "avail_pct": 100.0,
-   "checks": 5,
-   "date": "2026-10-18",
-   "ok": 5,
-   "p50_ms": 805,
-   "p95_ms": 957
-  },
-  {
-   "avail_pct": 100.0,
-   "checks": 30,
+   "checks": 25,
    "date": "2026-10-19",
-   "ok": 30,
-   "p50_ms": 749,
+   "ok": 25,
+   "p50_ms": 751,
    "p95_ms": 1099
   },
   {
@@ -548,23 +540,23 @@
    "ok": 15,
    "p50_ms": 685,
    "p95_ms": 916
+  },
+  {
+   "avail_pct": 100.0,
+   "checks": 5,
+   "date": "2026-11-18",
+   "ok": 5,
+   "p50_ms": 693,
+   "p95_ms": 847
   }
  ],
  "daily_postgrest": [
   {
-   "avail_pct": 97.3,
-   "checks": 37,
-   "date": "2026-10-18",
-   "ok": 36,
-   "p50_ms": 607,
-   "p95_ms": 1655
-  },
-  {
-   "avail_pct": 89.64,
-   "checks": 222,
+   "avail_pct": 87.57,
+   "checks": 185,
    "date": "2026-10-19",
-   "ok": 199,
-   "p50_ms": 545,
+   "ok": 162,
+   "p50_ms": 559,
    "p95_ms": 1615
   },
   {
@@ -798,17 +790,24 @@
    "ok": 111,
    "p50_ms": 520,
    "p95_ms": 1507
+  },
+  {
+   "avail_pct": 100.0,
+   "checks": 37,
+   "date": "2026-11-18",
+   "ok": 37,
+   "p50_ms": 558,
+   "p95_ms": 1188
   }
  ],
  "endpoints": [
   {
    "avail_24h": 100.0,
    "avail_7d": 92.31,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -838,10 +837,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -871,10 +870,10 @@
      4,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     413,
      427,
      480,
      446,
@@ -904,31 +903,31 @@
      420,
      434,
      378,
-     425
+     425,
+     420
     ]
    },
    "detail": "",
    "http": null,
    "id": "eelis",
    "members": 261,
-   "ms": 425,
+   "ms": 420,
    "name": "EELIS andmestikud",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 24,
    "status": "ok",
    "system": "EELIS",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://keskkonnaandmed.envir.ee/",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -958,10 +957,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -991,10 +990,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     790,
      606,
      717,
      691,
@@ -1024,31 +1023,31 @@
      639,
      576,
      607,
-     646
+     646,
+     715
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-assessment-units",
    "members": null,
-   "ms": 646,
+   "ms": 715,
    "name": "EstModel: Hindamisüksused",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/assessment-units",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1078,10 +1077,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1111,10 +1110,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     560,
      559,
      535,
      570,
@@ -1144,31 +1143,31 @@
      442,
      571,
      449,
-     561
+     561,
+     507
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-countries",
    "members": null,
-   "ms": 561,
+   "ms": 507,
    "name": "EstModel: Riigid",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/countries",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1198,10 +1197,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1231,10 +1230,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     612,
      509,
      570,
      620,
@@ -1264,31 +1263,31 @@
      545,
      617,
      420,
-     575
+     575,
+     577
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-districts",
    "members": null,
-   "ms": 575,
+   "ms": 577,
    "name": "EstModel: Vesikonnad",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/districts",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1318,10 +1317,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1351,10 +1350,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1004,
      837,
      1074,
      900,
@@ -1384,31 +1383,31 @@
      672,
      798,
      537,
-     732
+     732,
+     939
     ]
    },
    "detail": "body truncated at 262144 bytes, parse skipped",
    "http": 200,
    "id": "estmodel-rivers",
    "members": null,
-   "ms": 732,
+   "ms": 939,
    "name": "EstModel: Vooluveekogud",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/rivers",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1438,10 +1437,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1471,10 +1470,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     701,
      572,
      612,
      658,
@@ -1504,31 +1503,31 @@
      565,
      674,
      555,
-     570
+     570,
+     627
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-stations",
    "members": null,
-   "ms": 570,
+   "ms": 627,
    "name": "EstModel: Seirejaamad",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/stations",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1558,10 +1557,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1591,10 +1590,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     542,
      520,
      597,
      651,
@@ -1624,31 +1623,31 @@
      482,
      604,
      538,
-     453
+     453,
+     463
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-subdistricts",
    "members": null,
-   "ms": 447,
+   "ms": 463,
    "name": "EstModel: Alamvesikonnad",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/subdistricts",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1678,10 +1677,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1711,10 +1710,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     931,
      738,
      955,
      1029,
@@ -1744,31 +1743,31 @@
      833,
      920,
      782,
-     750
+     750,
+     836
     ]
    },
    "detail": "body truncated at 262144 bytes, parse skipped",
    "http": 200,
    "id": "estmodel-water-outlets",
    "members": null,
-   "ms": 750,
+   "ms": 836,
    "name": "EstModel: Väljalasud",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-17T20:54:01Z",
+   "ts": "2026-11-18T02:53:38Z",
    "url": "https://estmodel.envir.ee/water-outlets",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1798,10 +1797,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1831,10 +1830,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     532,
      453,
      476,
      491,
@@ -1864,31 +1863,31 @@
      571,
      412,
      492,
-     479
+     479,
+     412
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-hydroseire",
    "members": null,
-   "ms": 506,
+   "ms": 412,
    "name": "Hüdroloogiliste seireandmete aegread",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Hüdroloogia",
-   "ts": "2026-11-17T20:54:06Z",
+   "ts": "2026-11-18T02:53:43Z",
    "url": "https://keskkonnaandmed.envir.ee/f_hydroseire?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -1918,10 +1917,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -1951,10 +1950,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1524,
      1570,
      1521,
      3456,
@@ -1984,31 +1983,31 @@
      2870,
      2167,
      1400,
-     2058
+     2058,
+     945
     ]
    },
    "detail": "",
    "http": 200,
    "id": "hydroseire",
    "members": null,
-   "ms": 1716,
+   "ms": 945,
    "name": "Hüdroloogiline seire, veetase 2023-01-02",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Hüdroloogia",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://keskkonnaandmed.envir.ee/f_hydroseire?timeline_ts_utc=lt.2023-01-02T03:00:00&timeline_ts_utc=gt.2023-01-01T23:00:00&aegrida_nimi=eq.WL%20min&limit=5",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 76.92,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2038,10 +2037,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      3,
      5,
      5,
@@ -2071,10 +2070,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1257,
      1280,
      1521,
      1565,
@@ -2104,31 +2103,31 @@
      1181,
      1388,
      1436,
-     1339
+     1339,
+     1184
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-hoiatused-rss",
    "members": null,
-   "ms": 1339,
+   "ms": 1184,
    "name": "Ilmateenistus: hoiatuste RSS",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 20,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/rss/hoiatused_rss.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 76.92,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2158,10 +2157,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     6,
      3,
      5,
      5,
@@ -2191,10 +2190,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1246,
      1223,
      1473,
      1378,
@@ -2224,31 +2223,31 @@
      1155,
      1226,
      1423,
-     1258
+     1258,
+     1173
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-hoiatused-xml",
    "members": null,
-   "ms": 1258,
+   "ms": 1173,
    "name": "Ilmateenistus: hoiatused XML",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 20,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/hoiatus.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 92.31,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2278,10 +2277,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      4,
      6,
      6,
@@ -2311,10 +2310,10 @@
      4,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1729,
      1857,
      1955,
      1875,
@@ -2344,31 +2343,31 @@
      1512,
      2058,
      2435,
-     1367
+     1367,
+     1268
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-juur",
    "members": null,
-   "ms": 1367,
+   "ms": 1268,
    "name": "Ilmateenistus: teenuse juur",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 24,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://www.ilmateenistus.ee/",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 80.77,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2398,10 +2397,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      5,
      5,
      5,
@@ -2431,10 +2430,10 @@
      4,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1120,
      1094,
      1285,
      1205,
@@ -2464,31 +2463,31 @@
      972,
      1047,
      835,
-     1094
+     1094,
+     1188
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-prognoos-xml",
    "members": null,
-   "ms": 1094,
+   "ms": 1188,
    "name": "Ilmateenistus: Eesti prognoos XML",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 21,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/forecast.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 80.77,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2518,10 +2517,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     6,
      5,
      6,
      5,
@@ -2551,10 +2550,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1259,
      1174,
      1277,
      1386,
@@ -2584,31 +2583,31 @@
      1065,
      1127,
      951,
-     1075
+     1075,
+     1069
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-vaatlusandmed-xml",
    "members": null,
-   "ms": 1075,
+   "ms": 1069,
    "name": "Ilmateenistus: Eesti vaatlusandmed XML",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 21,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/observations.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2638,10 +2637,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -2671,10 +2670,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     580,
      561,
      665,
      641,
@@ -2704,31 +2703,31 @@
      514,
      665,
      829,
-     598
+     598,
+     644
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-items-query",
    "members": null,
-   "ms": 598,
+   "ms": 644,
    "name": "KAIA dokumentide metaandmete päring",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-17T20:54:32Z",
+   "ts": "2026-11-18T02:54:08Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/active/items/query",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2758,10 +2757,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -2791,10 +2790,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     834,
      831,
      817,
      839,
@@ -2824,31 +2823,31 @@
      788,
      753,
      1029,
-     767
+     767,
+     693
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-lists-active",
    "members": null,
-   "ms": 767,
+   "ms": 693,
    "name": "KAIA aktiivse valikuhierarhia metaandmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-17T20:54:33Z",
+   "ts": "2026-11-18T02:54:09Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/active",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2878,10 +2877,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -2911,10 +2910,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     860,
      820,
      782,
      888,
@@ -2944,31 +2943,31 @@
      685,
      766,
      1065,
-     800
+     800,
+     847
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-lists-archive",
    "members": null,
-   "ms": 800,
+   "ms": 847,
    "name": "KAIA arhiivi valikuhierarhia metaandmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-17T20:54:33Z",
+   "ts": "2026-11-18T02:54:09Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/archive",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -2998,10 +2997,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3031,10 +3030,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     707,
      690,
      647,
      733,
@@ -3064,31 +3063,31 @@
      593,
      651,
      843,
-     685
+     685,
+     703
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-swagger",
    "members": null,
-   "ms": 685,
+   "ms": 703,
    "name": "KAIA OpenAPI teenusekirjeldus",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-17T20:54:33Z",
+   "ts": "2026-11-18T02:54:09Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/swagger/v1/swagger.json",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3118,10 +3117,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3151,10 +3150,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     676,
      596,
      600,
      729,
@@ -3184,31 +3183,31 @@
      635,
      600,
      549,
-     633
+     633,
+     655
     ]
    },
    "detail": "",
    "http": null,
    "id": "kaia-vaated",
    "members": 7,
-   "ms": 633,
+   "ms": 655,
    "name": "KAIA avaandmete failivaated",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-17T20:54:33Z",
+   "ts": "2026-11-18T02:54:09Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/dhs/Active/documentList.aspx",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3238,10 +3237,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3271,10 +3270,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     851,
      781,
      880,
      917,
@@ -3304,31 +3303,31 @@
      896,
      830,
      851,
-     882
+     882,
+     914
     ]
    },
    "detail": "body truncated at 65536 bytes, parse skipped",
    "http": 200,
    "id": "keskkonnaandmed-root",
    "members": null,
-   "ms": 882,
+   "ms": 914,
    "name": "Juur-URL, OpenAPI teenusekirjeldus",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Keskkonnaandmed",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3358,10 +3357,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3391,10 +3390,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     530,
      448,
      484,
      446,
@@ -3424,31 +3423,31 @@
      574,
      406,
      524,
-     396
+     396,
+     461
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-keskkonnaseire",
    "members": null,
-   "ms": 396,
+   "ms": 461,
    "name": "Keskkonnaseire avaandmete andmeteenused",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Keskkonnaseire",
-   "ts": "2026-11-17T20:54:09Z",
+   "ts": "2026-11-18T02:53:46Z",
    "url": "https://keskkonnaandmed.envir.ee/f_keskkonnaseire?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3478,10 +3477,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3511,10 +3510,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     2298,
      2419,
      2563,
      2568,
@@ -3544,31 +3543,31 @@
      2578,
      2850,
      2516,
-     2598
+     2598,
+     2295
     ]
    },
    "detail": "",
    "http": 200,
    "id": "keskkonnaseire",
    "members": null,
-   "ms": 2176,
+   "ms": 2295,
    "name": "Keskkonnaseire, programm PR0127 aastal 2021",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Keskkonnaseire",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_keskkonnaseire?seiretoo_seotud_programmi_kood_iv=eq.PR0127&seireaeg_algus=gte.2021-01-01T00:00:00&seireaeg_algus=lt.2022-01-01T00:00:00&naitaja_nimetus=in.(Kloriid,%C3%9Cldraud,Vee%20temperatuur,Elavh%C3%B5be,PAH%20summa)&limit=5",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3598,10 +3597,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3631,10 +3630,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     649,
      665,
      777,
      774,
@@ -3664,31 +3663,31 @@
      664,
      719,
      594,
-     666
+     666,
+     702
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kese-juur",
    "members": null,
-   "ms": 666,
+   "ms": 702,
    "name": "KESE: teenuse juur",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Keskkonnaseire infosüsteem",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://kese.envir.ee",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3718,10 +3717,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3751,10 +3750,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     456,
      441,
      453,
      498,
@@ -3784,31 +3783,31 @@
      642,
      400,
      662,
-     418
+     418,
+     437
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-element",
    "members": null,
-   "ms": 418,
+   "ms": 437,
    "name": "f_kliima_element",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:09Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_element?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3838,10 +3837,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3871,10 +3870,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     483,
      438,
      462,
      435,
@@ -3904,31 +3903,31 @@
      414,
      414,
      648,
-     439
+     439,
+     435
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-jaam-vaatlus",
    "members": null,
-   "ms": 408,
+   "ms": 435,
    "name": "Kliima: jaamade metaandmed ja elementide mõõtmisperioodid Climate: station metadata and element measurement periods",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:09Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_jaam_vaatlus?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -3958,10 +3957,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -3991,10 +3990,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     469,
      419,
      498,
      483,
@@ -4024,31 +4023,31 @@
      544,
      447,
      563,
-     428
+     428,
+     449
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-kuu",
    "members": null,
-   "ms": 428,
+   "ms": 449,
    "name": "Kliima: kuuandmed Climate: monthly data",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:09Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_kuu?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4078,10 +4077,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4111,10 +4110,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     464,
      431,
      490,
      498,
@@ -4144,31 +4143,31 @@
      440,
      402,
      539,
-     425
+     425,
+     548
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-minut",
    "members": null,
-   "ms": 391,
+   "ms": 548,
    "name": "Kliima: 10-minuti andmed Climate: 10-minute data",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:10Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_minut?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4198,10 +4197,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4231,10 +4230,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     483,
      473,
      472,
      481,
@@ -4264,31 +4263,31 @@
      516,
      436,
      501,
-     497
+     497,
+     522
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-paev",
    "members": null,
-   "ms": 400,
+   "ms": 522,
    "name": "Kliima: ööpäevaandmed Climate: daily data",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:10Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4318,10 +4317,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4351,10 +4350,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     496,
      460,
      485,
      508,
@@ -4384,31 +4383,31 @@
      416,
      423,
      499,
-     486
+     486,
+     532
     ]
    },
    "detail": "",
    "http": 200,
    "id": "f-kliima-tund",
    "members": null,
-   "ms": 417,
+   "ms": 532,
    "name": "Kliima: tunniandmed  Climate: hourly data",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:10Z",
+   "ts": "2026-11-18T02:53:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_tund?limit=1",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4438,10 +4437,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4471,10 +4470,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     437,
      430,
      479,
      475,
@@ -4504,31 +4503,31 @@
      421,
      398,
      382,
-     443
+     443,
+     399
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-element",
    "members": null,
-   "ms": 443,
+   "ms": 399,
    "name": "Kliima elementide metaandmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_element",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4558,10 +4557,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4591,10 +4590,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     388,
      396,
      467,
      477,
@@ -4624,31 +4623,31 @@
      419,
      438,
      395,
-     402
+     402,
+     400
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-jaam-vaatlus",
    "members": null,
-   "ms": 402,
+   "ms": 400,
    "name": "Kliima vaatlusjaamade metaandmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_jaam_vaatlus?limit=1",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4678,10 +4677,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4711,10 +4710,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     428,
      433,
      475,
      476,
@@ -4744,31 +4743,31 @@
      406,
      405,
      387,
-     402
+     402,
+     420
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-kuu",
    "members": null,
-   "ms": 402,
+   "ms": 420,
    "name": "Kliima kuu andmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:34Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_kuu?limit=1",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4798,10 +4797,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4831,10 +4830,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     408,
      418,
      448,
      473,
@@ -4864,31 +4863,31 @@
      409,
      409,
      342,
-     417
+     417,
+     401
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-minut",
    "members": null,
-   "ms": 417,
+   "ms": 401,
    "name": "Kliima 10-minuti andmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_minut?limit=1",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -4918,10 +4917,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -4951,10 +4950,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     442,
      449,
      470,
      494,
@@ -4984,31 +4983,31 @@
      430,
      437,
      372,
-     403
+     403,
+     449
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-paev",
    "members": null,
-   "ms": 403,
+   "ms": 449,
    "name": "Kliima ööpäeva andmed, Ruhnu ja Kihnu õhuniiskus 2023",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?aasta=eq.2023&kuu=gt.10&paev=lt.8&element_kood=eq.DRH08&jaam_kood=in.(AJRUHN01,AJKIHN01)&limit=5",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5038,10 +5037,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -5071,10 +5070,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     455,
      444,
      504,
      503,
@@ -5104,31 +5103,31 @@
      454,
      467,
      382,
-     424
+     424,
+     451
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-paev-nimefilter",
    "members": null,
-   "ms": 424,
+   "ms": 451,
    "name": "Kliima ööpäeva andmed, Võru 2006 (like-filter ja sortimine)",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?jaam_nimi=like.V%C3%B5ru&aasta=eq.2006&element_kood=like.DTA08&order=kuu.asc,paev.asc&limit=5",
    "verified": true
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5158,10 +5157,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      6,
      6,
      6,
@@ -5191,10 +5190,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     448,
      433,
      458,
      472,
@@ -5224,31 +5223,31 @@
      411,
      401,
      354,
-     403
+     403,
+     447
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kliima-tund",
    "members": null,
-   "ms": 403,
+   "ms": 447,
    "name": "Kliima tunniandmed",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 26,
    "status": "ok",
    "system": "Kliima",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_tund?limit=1",
    "verified": true
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 61.54,
-   "checks_24h": 3,
+   "avail_7d": 65.38,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5278,10 +5277,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     5,
      4,
      3,
      5,
@@ -5311,10 +5310,10 @@
      4,
      2,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     702,
      719,
      728,
      646,
@@ -5344,31 +5343,31 @@
      580,
      505,
      597,
-     599
+     599,
+     643
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-bunkering-company",
    "members": null,
-   "ms": 599,
+   "ms": 643,
    "name": "Kütuseseire: ettevõtted",
-   "ok_24h": 3,
-   "ok_7d": 16,
+   "ok_24h": 4,
+   "ok_7d": 17,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://kytus.envir.ee/bunkering-company/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 46.15,
-   "checks_24h": 3,
+   "avail_7d": 50.0,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5398,10 +5397,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     4,
      3,
      5,
      3,
@@ -5431,10 +5430,10 @@
      3,
      1,
      2,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     607,
      720,
      642,
      700,
@@ -5464,31 +5463,31 @@
      530,
      598,
      719,
-     600
+     600,
+     558
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-monitoring",
    "members": null,
-   "ms": 600,
+   "ms": 558,
    "name": "Kütuseseire: seireandmed",
-   "ok_24h": 3,
-   "ok_7d": 12,
+   "ok_24h": 4,
+   "ok_7d": 13,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://kytus.envir.ee/monitoring/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
    "avail_7d": 76.92,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5518,10 +5517,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     7,
      4,
      5,
      4,
@@ -5551,10 +5550,10 @@
      4,
      2,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     667,
      699,
      685,
      772,
@@ -5584,31 +5583,31 @@
      578,
      483,
      518,
-     620
+     620,
+     562
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-source-of-pollution",
    "members": null,
-   "ms": 620,
+   "ms": 562,
    "name": "Kütuseseire: heiteallikad",
-   "ok_24h": 3,
+   "ok_24h": 4,
    "ok_7d": 20,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://kytus.envir.ee/source-of-pollution/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 50.0,
-   "checks_24h": 3,
+   "avail_7d": 53.85,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5638,10 +5637,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     6,
      3,
      6,
      6,
@@ -5671,10 +5670,10 @@
      3,
      1,
      2,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     519,
      558,
      596,
      632,
@@ -5704,31 +5703,31 @@
      459,
      603,
      487,
-     593
+     593,
+     599
     ]
    },
    "detail": "",
    "http": 200,
    "id": "pakis-opendata",
    "members": null,
-   "ms": 593,
+   "ms": 599,
    "name": "PAKIS: pakendijäätmete avaandmed",
-   "ok_24h": 3,
-   "ok_7d": 13,
+   "ok_24h": 4,
+   "ok_7d": 14,
    "status": "ok",
    "system": "Pakendiregister",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://pakis.envir.ee/pakis/main/opendata",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 57.69,
-   "checks_24h": 3,
+   "avail_7d": 61.54,
+   "checks_24h": 4,
    "checks_7d": 26,
    "days": {
     "checks": [
-     7,
      6,
      6,
      6,
@@ -5758,10 +5757,10 @@
      5,
      4,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     4,
      3,
      5,
      6,
@@ -5791,10 +5790,10 @@
      3,
      2,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     533,
      701,
      689,
      612,
@@ -5824,25 +5823,26 @@
      499,
      581,
      564,
-     601
+     601,
+     585
     ]
    },
    "detail": "",
    "http": 200,
    "id": "proto-opendata",
    "members": null,
-   "ms": 601,
+   "ms": 585,
    "name": "PROTO: probleemtoodete avaandmed",
-   "ok_24h": 3,
-   "ok_7d": 15,
+   "ok_24h": 4,
+   "ok_7d": 16,
    "status": "ok",
    "system": "Probleemtooteregister",
-   "ts": "2026-11-17T20:54:35Z",
+   "ts": "2026-11-18T02:54:11Z",
    "url": "https://proto.envir.ee/proto/main/opendata",
    "verified": false
   }
  ],
- "event_count": 87,
+ "event_count": 86,
  "event_count_verified": 5,
  "events": [
   {
@@ -9578,19 +9578,19 @@
    "verified": 0
   },
   {
-   "after": "2026-10-18T01:16:58Z",
+   "after": null,
    "cause": "rate_limited",
    "count": 1,
    "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
    "duration_s": 19082,
    "end": "2026-10-18T11:28:13Z",
    "last_ts": "2026-10-18T06:10:11Z",
-   "max_s": 36675,
+   "max_s": 30841,
    "members": [
     {
      "end": "2026-10-18T11:28:13Z",
      "id": "proto-opendata",
-     "max_s": 36675,
+     "max_s": 30841,
      "min_s": 0
     }
    ],
@@ -9600,66 +9600,11 @@
     "Probleemtooteregister"
    ],
    "verified": 0
-  },
-  {
-   "after": null,
-   "cause": "rate_limited",
-   "count": 6,
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 7466,
-   "end": "2026-10-17T23:15:01Z",
-   "last_ts": "2026-10-17T21:10:37Z",
-   "max_s": 8425,
-   "members": [
-    {
-     "end": "2026-10-17T23:14:51Z",
-     "id": "ilmateenistus-prognoos-xml",
-     "max_s": 8415,
-     "min_s": 0
-    },
-    {
-     "end": "2026-10-17T23:14:51Z",
-     "id": "ilmateenistus-hoiatused-xml",
-     "max_s": 8415,
-     "min_s": 0
-    },
-    {
-     "end": "2026-10-17T23:14:51Z",
-     "id": "ilmateenistus-hoiatused-rss",
-     "max_s": 8415,
-     "min_s": 0
-    },
-    {
-     "end": "2026-10-17T23:14:55Z",
-     "id": "kytus-bunkering-company",
-     "max_s": 8419,
-     "min_s": 0
-    },
-    {
-     "end": "2026-10-17T23:15:01Z",
-     "id": "kytus-source-of-pollution",
-     "max_s": 8425,
-     "min_s": 0
-    },
-    {
-     "end": "2026-10-17T23:14:55Z",
-     "id": "kytus-monitoring",
-     "max_s": 8419,
-     "min_s": 0
-    }
-   ],
-   "min_s": 0,
-   "start": "2026-10-17T21:10:35Z",
-   "systems": [
-    "Ilmateenistus",
-    "Kütuseseire"
-   ],
-   "verified": 0
   }
  ],
- "first_record": "2026-10-17T21:10:00Z",
- "generated_at": "2026-11-17T20:54:36Z",
- "incident_count": 357,
+ "first_record": "2026-10-18T06:09:30Z",
+ "generated_at": "2026-11-18T02:54:12Z",
+ "incident_count": 351,
  "incidents": [
   {
    "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
@@ -11663,55 +11608,39 @@
   }
  ],
  "interval_minutes": 30,
- "last_check": "2026-11-17T20:54:35Z",
+ "last_check": "2026-11-18T02:54:11Z",
  "outages_by_endpoint": [
   {
    "count": 39,
    "id": "proto-opendata",
    "name": "PROTO: probleemtoodete avaandmed",
-   "total_max_s": 1747741,
+   "total_max_s": 1741907,
    "total_min_s": 379787,
    "total_s": 1093731
   },
   {
-   "count": 35,
+   "count": 34,
    "id": "kytus-monitoring",
    "name": "Kütuseseire: seireandmed",
-   "total_max_s": 1802259,
+   "total_max_s": 1793840,
    "total_min_s": 586014,
-   "total_s": 1226322
+   "total_s": 1218864
   },
   {
-   "count": 33,
+   "count": 32,
    "id": "kytus-bunkering-company",
    "name": "Kütuseseire: ettevõtted",
-   "total_max_s": 1647382,
+   "total_max_s": 1638963,
    "total_min_s": 406724,
-   "total_s": 1024231
+   "total_s": 1016773
   },
   {
-   "count": 30,
+   "count": 29,
    "id": "kytus-source-of-pollution",
    "name": "Kütuseseire: heiteallikad",
-   "total_max_s": 1472809,
+   "total_max_s": 1464384,
    "total_min_s": 408482,
-   "total_s": 961907
-  },
-  {
-   "count": 27,
-   "id": "ilmateenistus-hoiatused-rss",
-   "name": "Ilmateenistus: hoiatuste RSS",
-   "total_max_s": 1237522,
-   "total_min_s": 196425,
-   "total_s": 765165
-  },
-  {
-   "count": 27,
-   "id": "ilmateenistus-prognoos-xml",
-   "name": "Ilmateenistus: Eesti prognoos XML",
-   "total_max_s": 1168160,
-   "total_min_s": 138004,
-   "total_s": 684522
+   "total_s": 954443
   },
   {
    "count": 26,
@@ -11723,11 +11652,27 @@
   },
   {
    "count": 26,
+   "id": "ilmateenistus-hoiatused-rss",
+   "name": "Ilmateenistus: hoiatuste RSS",
+   "total_max_s": 1229107,
+   "total_min_s": 196425,
+   "total_s": 757709
+  },
+  {
+   "count": 26,
+   "id": "ilmateenistus-prognoos-xml",
+   "name": "Ilmateenistus: Eesti prognoos XML",
+   "total_max_s": 1159745,
+   "total_min_s": 138004,
+   "total_s": 677066
+  },
+  {
+   "count": 25,
    "id": "ilmateenistus-hoiatused-xml",
    "name": "Ilmateenistus: hoiatused XML",
-   "total_max_s": 1192783,
+   "total_max_s": 1184368,
    "total_min_s": 217722,
-   "total_s": 739738
+   "total_s": 732282
   },
   {
    "count": 24,
@@ -11748,10 +11693,10 @@
  ],
  "outages_by_system": [
   {
-   "affected_max_s": 2175811,
+   "affected_max_s": 2167386,
    "affected_min_s": 841981,
-   "affected_s": 1571700,
-   "count": 98,
+   "affected_s": 1564236,
+   "count": 95,
    "name": "Kütuseseire"
   },
   {
@@ -11762,17 +11707,17 @@
    "name": "Pakendiregister"
   },
   {
-   "affected_max_s": 1747741,
+   "affected_max_s": 1741907,
    "affected_min_s": 379787,
    "affected_s": 1093731,
    "count": 39,
    "name": "Probleemtooteregister"
   },
   {
-   "affected_max_s": 1471618,
+   "affected_max_s": 1463203,
    "affected_min_s": 271604,
-   "affected_s": 919345,
-   "count": 117,
+   "affected_s": 911889,
+   "count": 114,
    "name": "Ilmateenistus"
   },
   {
@@ -11828,122 +11773,122 @@
  "systems": [
   {
    "avail_24h": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "description": "Eesti Looduse Infosüsteemi andmed: kaitsealad, kaitstavad loodusobjektid ja nendega seotud dokumendid ning õiguslikud alused. Kasutatakse looduskaitse korralduses ja planeerimisel.",
    "endpoints": 1,
    "name": "EELIS",
    "ok": 1,
-   "ok_24h": 3,
+   "ok_24h": 4,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 21,
+   "checks_24h": 28,
    "description": "Reostuskoormuste ja vooluhulkade hinnangud seirejaamades, vooluveekogude lävendites ja hindamisüksustes. Hinnangud tulevad Keskkonnaagentuuri seirepõhisest ja allikapõhisest EstModeli mudelist; rakendus näitab ka hinnangute aluseks olevaid seireandmeid.",
    "endpoints": 7,
    "name": "EstModel",
    "ok": 7,
-   "ok_24h": 21,
+   "ok_24h": 28,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 6,
+   "checks_24h": 8,
    "description": "Hüdroloogilise seire tunniandmed: veetasemed ja muud veekogude näitajad jõgedel ja rannikumeres, koos mõõtejaamade asukohtadega. Kasutatakse veeolukorra jälgimiseks ja veemajanduses.",
    "endpoints": 2,
    "name": "Hüdroloogia",
    "ok": 2,
-   "ok_24h": 6,
+   "ok_24h": 8,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 15,
+   "checks_24h": 20,
    "description": "Riigi ilmateenistuse avalik teenus: ilmaprognoosid, hoiatused ohtliku ilma kohta, mereilmateade, mudelprognoosid ning ilmajaamade vaatlusandmed. Vaatlusandmed on masinliidesena saadaval XML-kujul.",
    "endpoints": 5,
    "name": "Ilmateenistus",
    "ok": 5,
-   "ok_24h": 15,
+   "ok_24h": 20,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 15,
+   "checks_24h": 20,
    "description": "Looduskeskkonna avaandmete failide allalaadimise teenus. Võimaldab masinliidese kaudu otsida ja alla laadida meteoroloogia ja hüdroloogia andmefaile.",
    "endpoints": 5,
    "name": "KAIA",
    "ok": 5,
-   "ok_24h": 15,
+   "ok_24h": 20,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "description": "Keskkonna- ja ilmavaldkonna andmeteenuste keskkonna juurteenus. See loetleb kõik saadaolevad andmestikud ja nende kuju, mistõttu on see esimene koht, kust arendaja alustab. Kui see teenus ei vasta, ei ole ka ülejäänud andmeteenused leitavad.",
    "endpoints": 1,
    "name": "Keskkonnaandmed",
    "ok": 1,
-   "ok_24h": 3,
+   "ok_24h": 4,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 6,
+   "checks_24h": 8,
    "description": "Riikliku keskkonnaseire mõõtmistulemused seireprogrammide ja näitajate kaupa. Kasutatakse keskkonnaseisundi hindamisel ja aruandluses.",
    "endpoints": 2,
    "name": "Keskkonnaseire",
    "ok": 2,
-   "ok_24h": 6,
+   "ok_24h": 8,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "description": "KESE on andmekogu, kuhu kogutakse keskkonnaseire seaduse alusel riikliku seireprogrammi, kalanduse andmekogumise ning muude uuringute seireandmed. Avaandmetena jõuavad need andmeteenuste kaudu välja.",
    "endpoints": 1,
    "name": "Keskkonnaseire infosüsteem",
    "ok": 1,
-   "ok_24h": 3,
+   "ok_24h": 4,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 39,
+   "checks_24h": 52,
    "description": "Ilmajaamade mõõtmisandmed kuu, ööpäeva, tunni ja 10 minuti täpsusega, koos jaamade ja mõõdetavate suuruste kirjeldustega. Neid andmeid kasutatakse kliimastatistikas, aruandluses ja uuringutes.",
    "endpoints": 13,
    "name": "Kliima",
    "ok": 13,
-   "ok_24h": 39,
+   "ok_24h": 52,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 9,
+   "checks_24h": 12,
    "description": "Eesti turul müüdavate ja tarbitavate vedelkütuste keskkonnaparameetrite kvaliteedi ja koguste seire. Osa riiklikust kütusekvaliteedi juhtimissüsteemist, mille kaudu täidetakse Euroopa Liidu kütusedirektiivide nõudeid.",
    "endpoints": 3,
    "name": "Kütuseseire",
    "ok": 3,
-   "ok_24h": 9,
+   "ok_24h": 12,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "description": "Turule lastud kauba pakendite, Eestis tekkinud pakendijäätmete, korduskasutuse ja taaskasutuse sihtarvude arvestus. Andmeid kasutatakse pakendiseadusest tulenevate kohustuste täitmiseks ja Euroopa Komisjonile aruandmiseks.",
    "endpoints": 1,
    "name": "Pakendiregister",
    "ok": 1,
-   "ok_24h": 3,
+   "ok_24h": 4,
    "problem": 0
   },
   {
    "avail_24h": 100.0,
-   "checks_24h": 3,
+   "checks_24h": 4,
    "description": "Arvestus Eestis turule lastud probleemtoodete ja neist tekkinud jäätmete taaskasutamise ning kõrvaldamise kohta, sealhulgas taaskasutuse sihtarvude täitmise ja Euroopa Komisjonile esitatava jäätmealase teabe jaoks.",
    "endpoints": 1,
    "name": "Probleemtooteregister",
    "ok": 1,
-   "ok_24h": 3,
+   "ok_24h": 4,
    "problem": 0
   }
  ],
