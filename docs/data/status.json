@@ -2,22 +2,21 @@
  "availability": {
   "checks_24h": 168,
   "checks_7d": 1050,
-  "d7": 93.71,
-  "h24": 100.0,
-  "ok_24h": 168,
-  "ok_7d": 984
+  "d7": 92.86,
+  "h24": 88.69,
+  "ok_24h": 149,
+  "ok_7d": 975
  },
  "cadence": {
   "days": 7.0,
   "expected_runs": 336,
   "max_gap_minutes": 612,
-  "median_gap_minutes": 431,
+  "median_gap_minutes": 423,
   "nominal_minutes": 30,
   "p90_gap_minutes": 534,
-  "runs": 25
+  "runs": 26
  },
  "chart_dates": [
-  "2026-10-19",
   "2026-10-20",
   "2026-10-21",
   "2026-10-22",
@@ -47,24 +46,17 @@
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
-  "2026-11-18"
+  "2026-11-18",
+  "2026-11-19"
  ],
  "chart_days": 30,
  "daily": [
   {
-   "avail_pct": 84.52,
-   "checks": 84,
-   "date": "2026-10-19",
-   "ok": 71,
-   "p50_ms": 620,
-   "p95_ms": 1391
-  },
-  {
-   "avail_pct": 96.43,
-   "checks": 252,
+   "avail_pct": 96.67,
+   "checks": 210,
    "date": "2026-10-20",
-   "ok": 243,
-   "p50_ms": 614,
+   "ok": 203,
+   "p50_ms": 612,
    "p95_ms": 1955
   },
   {
@@ -298,23 +290,23 @@
    "ok": 126,
    "p50_ms": 631,
    "p95_ms": 1377
+  },
+  {
+   "avail_pct": 54.76,
+   "checks": 42,
+   "date": "2026-11-19",
+   "ok": 23,
+   "p50_ms": 783,
+   "p95_ms": 1522
   }
  ],
  "daily_kaia": [
   {
    "avail_pct": 100.0,
-   "checks": 10,
-   "date": "2026-10-19",
-   "ok": 10,
-   "p50_ms": 751,
-   "p95_ms": 1391
-  },
-  {
-   "avail_pct": 100.0,
-   "checks": 30,
+   "checks": 25,
    "date": "2026-10-20",
-   "ok": 30,
-   "p50_ms": 772,
+   "ok": 25,
+   "p50_ms": 765,
    "p95_ms": 1042
   },
   {
@@ -548,23 +540,23 @@
    "ok": 15,
    "p50_ms": 693,
    "p95_ms": 847
+  },
+  {
+   "avail_pct": 100.0,
+   "checks": 5,
+   "date": "2026-11-19",
+   "ok": 5,
+   "p50_ms": 738,
+   "p95_ms": 952
   }
  ],
  "daily_postgrest": [
   {
-   "avail_pct": 82.43,
-   "checks": 74,
-   "date": "2026-10-19",
-   "ok": 61,
-   "p50_ms": 580,
-   "p95_ms": 1570
-  },
-  {
-   "avail_pct": 95.95,
-   "checks": 222,
+   "avail_pct": 96.22,
+   "checks": 185,
    "date": "2026-10-20",
-   "ok": 213,
-   "p50_ms": 596,
+   "ok": 178,
+   "p50_ms": 574,
    "p95_ms": 2099
   },
   {
@@ -798,12 +790,20 @@
    "ok": 111,
    "p50_ms": 591,
    "p95_ms": 1377
+  },
+  {
+   "avail_pct": 48.65,
+   "checks": 37,
+   "date": "2026-11-19",
+   "ok": 18,
+   "p50_ms": 783,
+   "p95_ms": 1522
   }
  ],
  "endpoints": [
   {
-   "avail_24h": 100.0,
-   "avail_7d": 92.0,
+   "avail_24h": 75.0,
+   "avail_7d": 88.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -812,7 +812,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -838,10 +837,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     6,
      6,
      6,
      6,
@@ -871,10 +870,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     427,
      480,
      446,
      461,
@@ -904,20 +903,21 @@
      434,
      378,
      425,
-     440
+     440,
+     null
     ]
    },
-   "detail": "",
+   "detail": "261/261 ei vasta: eelis-rahvalad (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-dok (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-linnuala (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-seosed (http 504 ",
    "http": null,
    "id": "eelis",
    "members": 261,
-   "ms": 440,
+   "ms": 10543,
    "name": "EELIS andmestikud",
-   "ok_24h": 4,
-   "ok_7d": 23,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 22,
+   "status": "down",
    "system": "EELIS",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:31Z",
    "url": "https://keskkonnaandmed.envir.ee/",
    "verified": true
   },
@@ -932,7 +932,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -958,14 +957,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -991,10 +990,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     606,
      717,
      691,
      718,
@@ -1024,20 +1023,21 @@
      576,
      607,
      646,
-     749
+     749,
+     856
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-assessment-units",
    "members": null,
-   "ms": 749,
+   "ms": 856,
    "name": "EstModel: Hindamisüksused",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/assessment-units",
    "verified": false
   },
@@ -1052,7 +1052,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1078,14 +1077,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1111,10 +1110,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     559,
      535,
      570,
      556,
@@ -1144,20 +1143,21 @@
      571,
      449,
      561,
-     551
+     551,
+     713
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-countries",
    "members": null,
-   "ms": 551,
+   "ms": 713,
    "name": "EstModel: Riigid",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/countries",
    "verified": false
   },
@@ -1172,7 +1172,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1198,14 +1197,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1231,10 +1230,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     509,
      570,
      620,
      670,
@@ -1264,20 +1263,21 @@
      617,
      420,
      575,
-     578
+     578,
+     605
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-districts",
    "members": null,
-   "ms": 578,
+   "ms": 605,
    "name": "EstModel: Vesikonnad",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/districts",
    "verified": false
   },
@@ -1292,7 +1292,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1318,14 +1317,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1351,10 +1350,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     837,
      1074,
      900,
      946,
@@ -1384,20 +1383,21 @@
      798,
      537,
      732,
-     990
+     990,
+     1064
     ]
    },
    "detail": "body truncated at 262144 bytes, parse skipped",
    "http": 200,
    "id": "estmodel-rivers",
    "members": null,
-   "ms": 990,
+   "ms": 1064,
    "name": "EstModel: Vooluveekogud",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/rivers",
    "verified": false
   },
@@ -1412,7 +1412,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1438,14 +1437,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1471,10 +1470,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     572,
      612,
      658,
      633,
@@ -1504,20 +1503,21 @@
      674,
      555,
      570,
-     627
+     627,
+     722
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-stations",
    "members": null,
-   "ms": 511,
+   "ms": 722,
    "name": "EstModel: Seirejaamad",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/stations",
    "verified": false
   },
@@ -1532,7 +1532,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1558,14 +1557,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1591,10 +1590,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     520,
      597,
      651,
      579,
@@ -1624,20 +1623,21 @@
      604,
      538,
      453,
-     485
+     485,
+     644
     ]
    },
    "detail": "",
    "http": 200,
    "id": "estmodel-subdistricts",
    "members": null,
-   "ms": 485,
+   "ms": 644,
    "name": "EstModel: Alamvesikonnad",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/subdistricts",
    "verified": false
   },
@@ -1652,7 +1652,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1678,14 +1677,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1711,10 +1710,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     738,
      955,
      1029,
      902,
@@ -1744,26 +1743,27 @@
      920,
      782,
      750,
-     1024
+     1024,
+     640
     ]
    },
    "detail": "body truncated at 262144 bytes, parse skipped",
    "http": 200,
    "id": "estmodel-water-outlets",
    "members": null,
-   "ms": 1024,
+   "ms": 640,
    "name": "EstModel: Väljalasud",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "EstModel",
-   "ts": "2026-11-18T19:37:37Z",
+   "ts": "2026-11-19T01:30:14Z",
    "url": "https://estmodel.envir.ee/water-outlets",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -1772,7 +1772,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1798,14 +1797,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -1831,10 +1830,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     453,
      476,
      491,
      434,
@@ -1864,26 +1863,27 @@
      412,
      492,
      479,
-     473
+     473,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-hydroseire",
    "members": null,
-   "ms": 510,
+   "ms": 10590,
    "name": "Hüdroloogiliste seireandmete aegread",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Hüdroloogia",
-   "ts": "2026-11-18T19:37:42Z",
+   "ts": "2026-11-19T01:34:42Z",
    "url": "https://keskkonnaandmed.envir.ee/f_hydroseire?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -1892,7 +1892,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -1918,14 +1917,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -1951,10 +1950,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     1570,
      1521,
      3456,
      2362,
@@ -1984,26 +1983,27 @@
      2167,
      1400,
      2058,
-     945
+     945,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "hydroseire",
    "members": null,
-   "ms": 4273,
+   "ms": 10552,
    "name": "Hüdroloogiline seire, veetase 2023-01-02",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Hüdroloogia",
-   "ts": "2026-11-18T19:38:07Z",
+   "ts": "2026-11-19T02:03:50Z",
    "url": "https://keskkonnaandmed.envir.ee/f_hydroseire?timeline_ts_utc=lt.2023-01-02T03:00:00&timeline_ts_utc=gt.2023-01-01T23:00:00&aegrida_nimi=eq.WL%20min&limit=5",
    "verified": true
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 80.0,
+   "avail_7d": 84.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -2012,7 +2012,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2038,10 +2037,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     3,
      5,
      5,
      3,
@@ -2071,10 +2070,10 @@
      3,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1280,
      1521,
      1565,
      1295,
@@ -2104,26 +2103,27 @@
      1388,
      1436,
      1339,
-     1184
+     1184,
+     2049
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-hoiatused-rss",
    "members": null,
-   "ms": 1166,
+   "ms": 2049,
    "name": "Ilmateenistus: hoiatuste RSS",
    "ok_24h": 4,
-   "ok_7d": 20,
+   "ok_7d": 21,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:51Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/rss/hoiatused_rss.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 80.0,
+   "avail_7d": 84.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -2132,7 +2132,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2158,10 +2157,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     3,
      5,
      5,
      2,
@@ -2191,10 +2190,10 @@
      3,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1223,
      1473,
      1378,
      1276,
@@ -2224,26 +2223,27 @@
      1226,
      1423,
      1258,
-     1190
+     1190,
+     1391
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-hoiatused-xml",
    "members": null,
-   "ms": 1190,
+   "ms": 1391,
    "name": "Ilmateenistus: hoiatused XML",
    "ok_24h": 4,
-   "ok_7d": 20,
+   "ok_7d": 21,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:53Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/hoiatus.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 92.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -2252,7 +2252,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2278,10 +2277,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     4,
      6,
      6,
      4,
@@ -2311,10 +2310,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1857,
      1955,
      1875,
      2013,
@@ -2344,26 +2343,27 @@
      2058,
      2435,
      1367,
-     1313
+     1313,
+     1522
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-juur",
    "members": null,
-   "ms": 1414,
+   "ms": 1522,
    "name": "Ilmateenistus: teenuse juur",
    "ok_24h": 4,
-   "ok_7d": 23,
+   "ok_7d": 24,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:55Z",
    "url": "https://www.ilmateenistus.ee/",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 84.0,
+   "avail_7d": 88.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -2372,7 +2372,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2398,10 +2397,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     5,
      5,
      5,
      3,
@@ -2431,10 +2430,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1094,
      1285,
      1205,
      1168,
@@ -2464,26 +2463,27 @@
      1047,
      835,
      1094,
-     1198
+     1198,
+     1214
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-prognoos-xml",
    "members": null,
-   "ms": 1198,
+   "ms": 1214,
    "name": "Ilmateenistus: Eesti prognoos XML",
    "ok_24h": 4,
-   "ok_7d": 21,
+   "ok_7d": 22,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:57Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/forecast.php",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 84.0,
+   "avail_7d": 88.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -2492,7 +2492,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2518,10 +2517,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     5,
      6,
      5,
      2,
@@ -2551,10 +2550,10 @@
      3,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     1174,
      1277,
      1386,
      1303,
@@ -2584,20 +2583,21 @@
      1127,
      951,
      1075,
-     1249
+     1249,
+     1276
     ]
    },
    "detail": "",
    "http": 200,
    "id": "ilmateenistus-vaatlusandmed-xml",
    "members": null,
-   "ms": 1249,
+   "ms": 1276,
    "name": "Ilmateenistus: Eesti vaatlusandmed XML",
    "ok_24h": 4,
-   "ok_7d": 21,
+   "ok_7d": 22,
    "status": "ok",
    "system": "Ilmateenistus",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:58Z",
    "url": "https://ilmateenistus.ee/ilma_andmed/xml/observations.php",
    "verified": false
   },
@@ -2612,7 +2612,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2638,14 +2637,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -2671,10 +2670,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     561,
      665,
      641,
      557,
@@ -2704,20 +2703,21 @@
      665,
      829,
      598,
-     644
+     644,
+     639
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-items-query",
    "members": null,
-   "ms": 693,
+   "ms": 639,
    "name": "KAIA dokumentide metaandmete päring",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:02:59Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/active/items/query",
    "verified": true
   },
@@ -2732,7 +2732,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2758,14 +2757,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -2791,10 +2790,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     831,
      817,
      839,
      858,
@@ -2824,20 +2823,21 @@
      753,
      1029,
      767,
-     693
+     693,
+     898
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-lists-active",
    "members": null,
-   "ms": 691,
+   "ms": 898,
    "name": "KAIA aktiivse valikuhierarhia metaandmed",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:03:01Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/active",
    "verified": true
   },
@@ -2852,7 +2852,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2878,14 +2877,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -2911,10 +2910,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     820,
      782,
      888,
      836,
@@ -2944,20 +2943,21 @@
      766,
      1065,
      800,
-     797
+     797,
+     952
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-lists-archive",
    "members": null,
-   "ms": 776,
+   "ms": 952,
    "name": "KAIA arhiivi valikuhierarhia metaandmed",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-18T19:38:08Z",
+   "ts": "2026-11-19T02:03:01Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/api/lists/archive",
    "verified": true
   },
@@ -2972,7 +2972,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -2998,14 +2997,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3031,10 +3030,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     690,
      647,
      733,
      668,
@@ -3064,20 +3063,21 @@
      651,
      843,
      685,
-     703
+     703,
+     738
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kaia-swagger",
    "members": null,
-   "ms": 893,
+   "ms": 738,
    "name": "KAIA OpenAPI teenusekirjeldus",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-18T19:38:09Z",
+   "ts": "2026-11-19T02:03:02Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/swagger/v1/swagger.json",
    "verified": true
   },
@@ -3092,7 +3092,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3118,14 +3117,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3151,10 +3150,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     596,
      600,
      729,
      692,
@@ -3184,26 +3183,27 @@
      600,
      549,
      633,
-     655
+     655,
+     736
     ]
    },
    "detail": "",
    "http": null,
    "id": "kaia-vaated",
    "members": 7,
-   "ms": 610,
+   "ms": 736,
    "name": "KAIA avaandmete failivaated",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "KAIA",
-   "ts": "2026-11-18T19:38:09Z",
+   "ts": "2026-11-19T02:03:02Z",
    "url": "https://avaandmed.keskkonnaportaal.ee/dhs/Active/documentList.aspx",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3212,7 +3212,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3238,14 +3237,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3271,10 +3270,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     781,
      880,
      917,
      920,
@@ -3304,26 +3303,27 @@
      830,
      851,
      882,
-     909
+     909,
+     null
     ]
    },
-   "detail": "body truncated at 65536 bytes, parse skipped",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "keskkonnaandmed-root",
    "members": null,
-   "ms": 844,
+   "ms": 10542,
    "name": "Juur-URL, OpenAPI teenusekirjeldus",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Keskkonnaandmed",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:03:49Z",
    "url": "https://keskkonnaandmed.envir.ee",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3332,7 +3332,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3358,14 +3357,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3391,10 +3390,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     448,
      484,
      446,
      504,
@@ -3424,26 +3423,27 @@
      406,
      524,
      396,
-     461
+     461,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-keskkonnaseire",
    "members": null,
-   "ms": 441,
+   "ms": 10541,
    "name": "Keskkonnaseire avaandmete andmeteenused",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Keskkonnaseire",
-   "ts": "2026-11-18T19:37:45Z",
+   "ts": "2026-11-19T01:38:15Z",
    "url": "https://keskkonnaandmed.envir.ee/f_keskkonnaseire?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3452,7 +3452,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3478,14 +3477,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3511,10 +3510,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     2419,
      2563,
      2568,
      2632,
@@ -3544,20 +3543,21 @@
      2850,
      2516,
      2598,
-     2743
+     2743,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "keskkonnaseire",
    "members": null,
-   "ms": 2774,
+   "ms": 10546,
    "name": "Keskkonnaseire, programm PR0127 aastal 2021",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Keskkonnaseire",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:03:51Z",
    "url": "https://keskkonnaandmed.envir.ee/f_keskkonnaseire?seiretoo_seotud_programmi_kood_iv=eq.PR0127&seireaeg_algus=gte.2021-01-01T00:00:00&seireaeg_algus=lt.2022-01-01T00:00:00&naitaja_nimetus=in.(Kloriid,%C3%9Cldraud,Vee%20temperatuur,Elavh%C3%B5be,PAH%20summa)&limit=5",
    "verified": true
   },
@@ -3572,7 +3572,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3598,14 +3597,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3631,10 +3630,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     665,
      777,
      774,
      705,
@@ -3664,26 +3663,27 @@
      719,
      594,
      666,
-     706
+     706,
+     920
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kese-juur",
    "members": null,
-   "ms": 706,
+   "ms": 920,
    "name": "KESE: teenuse juur",
    "ok_24h": 4,
    "ok_7d": 25,
    "status": "ok",
    "system": "Keskkonnaseire infosüsteem",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:03:04Z",
    "url": "https://kese.envir.ee",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3692,7 +3692,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3718,14 +3717,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3751,10 +3750,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     441,
      453,
      498,
      507,
@@ -3784,26 +3783,27 @@
      400,
      662,
      418,
-     437
+     437,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-kliima-element",
    "members": null,
-   "ms": 432,
+   "ms": 10531,
    "name": "f_kliima_element",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:45Z",
+   "ts": "2026-11-19T01:38:26Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_element?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3812,7 +3812,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3838,14 +3837,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3871,10 +3870,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     438,
      462,
      435,
      490,
@@ -3904,26 +3903,27 @@
      414,
      648,
      439,
-     474
+     474,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-kliima-jaam-vaatlus",
    "members": null,
-   "ms": 618,
+   "ms": 10551,
    "name": "Kliima: jaamade metaandmed ja elementide mõõtmisperioodid Climate: station metadata and element measurement periods",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:45Z",
+   "ts": "2026-11-19T01:38:29Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_jaam_vaatlus?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -3932,7 +3932,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -3958,14 +3957,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -3991,10 +3990,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     419,
      498,
      483,
      448,
@@ -4024,26 +4023,27 @@
      447,
      563,
      428,
-     476
+     476,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-kliima-kuu",
    "members": null,
-   "ms": 591,
+   "ms": 10548,
    "name": "Kliima: kuuandmed Climate: monthly data",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:46Z",
+   "ts": "2026-11-19T01:38:30Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_kuu?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4052,7 +4052,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4078,14 +4077,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4111,10 +4110,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     431,
      490,
      498,
      497,
@@ -4144,26 +4143,27 @@
      402,
      539,
      425,
-     492
+     492,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "connection failed: The read operation timed out",
+   "http": null,
    "id": "f-kliima-minut",
    "members": null,
-   "ms": 463,
+   "ms": 30390,
    "name": "Kliima: 10-minuti andmed Climate: 10-minute data",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:46Z",
+   "ts": "2026-11-19T01:38:36Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_minut?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4172,7 +4172,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4198,14 +4197,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4231,10 +4230,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     473,
      472,
      481,
      500,
@@ -4264,26 +4263,27 @@
      436,
      501,
      497,
-     522
+     522,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-kliima-paev",
    "members": null,
-   "ms": 638,
+   "ms": 10535,
    "name": "Kliima: ööpäevaandmed Climate: daily data",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:46Z",
+   "ts": "2026-11-19T01:38:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4292,7 +4292,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4318,14 +4317,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4351,10 +4350,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     460,
      485,
      508,
      512,
@@ -4384,26 +4383,27 @@
      423,
      499,
      486,
-     476
+     476,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "f-kliima-tund",
    "members": null,
-   "ms": 424,
+   "ms": 10543,
    "name": "Kliima: tunniandmed  Climate: hourly data",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:37:46Z",
+   "ts": "2026-11-19T01:38:47Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_tund?limit=1",
    "verified": false
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4412,7 +4412,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4438,14 +4437,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4471,10 +4470,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     430,
      479,
      475,
      475,
@@ -4504,26 +4503,27 @@
      398,
      382,
      443,
-     415
+     415,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "kliima-element",
    "members": null,
-   "ms": 415,
+   "ms": 10533,
    "name": "Kliima elementide metaandmed",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:03:59Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_element",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4532,7 +4532,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4558,14 +4557,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4591,10 +4590,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     396,
      467,
      477,
      443,
@@ -4624,26 +4623,27 @@
      438,
      395,
      402,
-     446
+     446,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "kliima-jaam-vaatlus",
    "members": null,
-   "ms": 446,
+   "ms": 10528,
    "name": "Kliima vaatlusjaamade metaandmed",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:04:01Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_jaam_vaatlus?limit=1",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4652,7 +4652,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4678,14 +4677,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4711,10 +4710,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     433,
      475,
      476,
      438,
@@ -4744,26 +4743,27 @@
      405,
      387,
      402,
-     420
+     420,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "kliima-kuu",
    "members": null,
-   "ms": 397,
+   "ms": 10530,
    "name": "Kliima kuu andmed",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:04:22Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_kuu?limit=1",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4772,7 +4772,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4798,14 +4797,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4831,10 +4830,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     418,
      448,
      473,
      487,
@@ -4864,26 +4863,27 @@
      409,
      342,
      417,
-     471
+     471,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "connection failed: The read operation timed out",
+   "http": null,
    "id": "kliima-minut",
    "members": null,
-   "ms": 471,
+   "ms": 30389,
    "name": "Kliima 10-minuti andmed",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:04:10Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_minut?limit=1",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -4892,7 +4892,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -4918,14 +4917,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -4951,10 +4950,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     449,
      470,
      494,
      463,
@@ -4984,26 +4983,27 @@
      437,
      372,
      403,
-     449
+     449,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "kliima-paev",
    "members": null,
-   "ms": 418,
+   "ms": 10532,
    "name": "Kliima ööpäeva andmed, Ruhnu ja Kihnu õhuniiskus 2023",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:10Z",
+   "ts": "2026-11-19T02:04:17Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?aasta=eq.2023&kuu=gt.10&paev=lt.8&element_kood=eq.DRH08&jaam_kood=in.(AJRUHN01,AJKIHN01)&limit=5",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5012,7 +5012,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5038,14 +5037,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -5071,10 +5070,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     444,
      504,
      503,
      500,
@@ -5104,26 +5103,27 @@
      467,
      382,
      424,
-     477
+     477,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "http": 504,
    "id": "kliima-paev-nimefilter",
    "members": null,
-   "ms": 477,
+   "ms": 10533,
    "name": "Kliima ööpäeva andmed, Võru 2006 (like-filter ja sortimine)",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:20Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_paev?jaam_nimi=like.V%C3%B5ru&aasta=eq.2006&element_kood=like.DTA08&order=kuu.asc,paev.asc&limit=5",
    "verified": true
   },
   {
-   "avail_24h": 100.0,
-   "avail_7d": 100.0,
+   "avail_24h": 75.0,
+   "avail_7d": 96.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5132,7 +5132,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5158,14 +5157,14 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
      6,
      6,
      6,
      6,
-     6,
      7,
      6,
      5,
@@ -5191,10 +5190,10 @@
      4,
      3,
      3,
-     3
+     3,
+     0
     ],
     "p50_ms": [
-     433,
      458,
      472,
      456,
@@ -5224,26 +5223,27 @@
      401,
      354,
      403,
-     453
+     453,
+     null
     ]
    },
-   "detail": "",
-   "http": 200,
+   "detail": "connection failed: The read operation timed out",
+   "http": null,
    "id": "kliima-tund",
    "members": null,
-   "ms": 453,
+   "ms": 30387,
    "name": "Kliima tunniandmed",
-   "ok_24h": 4,
-   "ok_7d": 25,
-   "status": "ok",
+   "ok_24h": 3,
+   "ok_7d": 24,
+   "status": "down",
    "system": "Kliima",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:28Z",
    "url": "https://keskkonnaandmed.envir.ee/f_kliima_tund?limit=1",
    "verified": true
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 68.0,
+   "avail_7d": 72.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5252,7 +5252,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5278,10 +5277,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     4,
      3,
      5,
      2,
@@ -5311,10 +5310,10 @@
      2,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     719,
      728,
      646,
      551,
@@ -5344,26 +5343,27 @@
      505,
      597,
      599,
-     731
+     731,
+     691
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-bunkering-company",
    "members": null,
-   "ms": 736,
+   "ms": 691,
    "name": "Kütuseseire: ettevõtted",
    "ok_24h": 4,
-   "ok_7d": 17,
+   "ok_7d": 18,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:02Z",
    "url": "https://kytus.envir.ee/bunkering-company/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 52.0,
+   "avail_7d": 56.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5372,7 +5372,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5398,10 +5397,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     3,
      5,
      3,
      3,
@@ -5431,10 +5430,10 @@
      1,
      2,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     720,
      642,
      700,
      658,
@@ -5464,26 +5463,27 @@
      598,
      719,
      600,
-     782
+     782,
+     522
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-monitoring",
    "members": null,
-   "ms": 824,
+   "ms": 522,
    "name": "Kütuseseire: seireandmed",
    "ok_24h": 4,
-   "ok_7d": 13,
+   "ok_7d": 14,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:03Z",
    "url": "https://kytus.envir.ee/monitoring/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 80.0,
+   "avail_7d": 84.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5492,7 +5492,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5518,10 +5517,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     4,
      5,
      4,
      4,
@@ -5551,10 +5550,10 @@
      2,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     699,
      685,
      772,
      689,
@@ -5584,26 +5583,27 @@
      483,
      518,
      620,
-     744
+     744,
+     715
     ]
    },
    "detail": "",
    "http": 200,
    "id": "kytus-source-of-pollution",
    "members": null,
-   "ms": 744,
+   "ms": 715,
    "name": "Kütuseseire: heiteallikad",
    "ok_24h": 4,
-   "ok_7d": 20,
+   "ok_7d": 21,
    "status": "ok",
    "system": "Kütuseseire",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:04Z",
    "url": "https://kytus.envir.ee/source-of-pollution/itemlist",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 60.0,
+   "avail_7d": 64.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5612,7 +5612,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5638,10 +5637,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     3,
      6,
      6,
      3,
@@ -5671,10 +5670,10 @@
      1,
      2,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     558,
      596,
      632,
      551,
@@ -5704,26 +5703,27 @@
      603,
      487,
      593,
-     623
+     623,
+     783
     ]
    },
    "detail": "",
    "http": 200,
    "id": "pakis-opendata",
    "members": null,
-   "ms": 623,
+   "ms": 783,
    "name": "PAKIS: pakendijäätmete avaandmed",
    "ok_24h": 4,
-   "ok_7d": 15,
+   "ok_7d": 16,
    "status": "ok",
    "system": "Pakendiregister",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:04Z",
    "url": "https://pakis.envir.ee/pakis/main/opendata",
    "verified": false
   },
   {
    "avail_24h": 100.0,
-   "avail_7d": 64.0,
+   "avail_7d": 68.0,
    "checks_24h": 4,
    "checks_7d": 25,
    "days": {
@@ -5732,7 +5732,6 @@
      6,
      6,
      6,
-     6,
      7,
      7,
      5,
@@ -5758,10 +5757,10 @@
      4,
      3,
      3,
-     3
+     3,
+     1
     ],
     "ok": [
-     3,
      5,
      6,
      2,
@@ -5791,10 +5790,10 @@
      2,
      3,
      3,
-     3
+     3,
+     1
     ],
     "p50_ms": [
-     701,
      689,
      612,
      675,
@@ -5824,27 +5823,220 @@
      581,
      564,
      601,
-     631
+     631,
+     791
     ]
    },
    "detail": "",
    "http": 200,
    "id": "proto-opendata",
    "members": null,
-   "ms": 631,
+   "ms": 791,
    "name": "PROTO: probleemtoodete avaandmed",
    "ok_24h": 4,
-   "ok_7d": 16,
+   "ok_7d": 17,
    "status": "ok",
    "system": "Probleemtooteregister",
-   "ts": "2026-11-18T19:38:11Z",
+   "ts": "2026-11-19T02:04:06Z",
    "url": "https://proto.envir.ee/proto/main/opendata",
    "verified": false
   }
  ],
- "event_count": 83,
- "event_count_verified": 5,
+ "event_count": 85,
+ "event_count_verified": 8,
  "events": [
+  {
+   "after": "2026-11-18T19:38:10Z",
+   "cause": "no_response",
+   "count": 2,
+   "detail": "connection failed: The read operation timed out",
+   "duration_s": 65,
+   "end": null,
+   "last_ts": "2026-11-19T02:04:28Z",
+   "max_s": 23225,
+   "members": [
+    {
+     "end": null,
+     "id": "kliima-minut",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-tund",
+     "max_s": 23224,
+     "min_s": 0
+    }
+   ],
+   "min_s": 0,
+   "start": "2026-11-19T02:04:10Z",
+   "systems": [
+    "Kliima"
+   ],
+   "verified": 2
+  },
+  {
+   "after": "2026-11-18T19:38:07Z",
+   "cause": "server_error",
+   "count": 8,
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 86,
+   "end": null,
+   "last_ts": "2026-11-19T02:04:22Z",
+   "max_s": 23228,
+   "members": [
+    {
+     "end": null,
+     "id": "hydroseire",
+     "max_s": 23228,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "keskkonnaandmed-root",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "keskkonnaseire",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-element",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-kuu",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-jaam-vaatlus",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-paev",
+     "max_s": 23225,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "kliima-paev-nimefilter",
+     "max_s": 23224,
+     "min_s": 0
+    }
+   ],
+   "min_s": 0,
+   "start": "2026-11-19T02:03:49Z",
+   "systems": [
+    "Hüdroloogia",
+    "Keskkonnaandmed",
+    "Keskkonnaseire",
+    "Kliima"
+   ],
+   "verified": 8
+  },
+  {
+   "after": "2026-11-18T19:37:46Z",
+   "cause": "no_response",
+   "count": 1,
+   "detail": "connection failed: The read operation timed out",
+   "duration_s": 1599,
+   "end": null,
+   "last_ts": "2026-11-19T01:38:36Z",
+   "max_s": 23249,
+   "members": [
+    {
+     "end": null,
+     "id": "f-kliima-minut",
+     "max_s": 23249,
+     "min_s": 0
+    }
+   ],
+   "min_s": 0,
+   "start": "2026-11-19T01:38:36Z",
+   "systems": [
+    "Kliima"
+   ],
+   "verified": 0
+  },
+  {
+   "after": "2026-11-18T19:37:37Z",
+   "cause": "server_error",
+   "count": 8,
+   "detail": "261/261 ei vasta: eelis-rahvalad (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-dok (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-linnu",
+   "duration_s": 2084,
+   "end": null,
+   "last_ts": "2026-11-19T01:38:47Z",
+   "max_s": 23258,
+   "members": [
+    {
+     "end": null,
+     "id": "eelis",
+     "max_s": 23258,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-hydroseire",
+     "max_s": 23253,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-keskkonnaseire",
+     "max_s": 23250,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-kliima-jaam-vaatlus",
+     "max_s": 23250,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-kliima-kuu",
+     "max_s": 23249,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-kliima-tund",
+     "max_s": 23249,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-kliima-paev",
+     "max_s": 23249,
+     "min_s": 0
+    },
+    {
+     "end": null,
+     "id": "f-kliima-element",
+     "max_s": 23250,
+     "min_s": 0
+    }
+   ],
+   "min_s": 0,
+   "start": "2026-11-19T01:30:31Z",
+   "systems": [
+    "EELIS",
+    "Hüdroloogia",
+    "Keskkonnaseire",
+    "Kliima"
+   ],
+   "verified": 1
+  },
   {
    "after": "2026-11-15T17:09:28Z",
    "cause": "rate_limited",
@@ -9405,43 +9597,43 @@
    "verified": 0
   },
   {
-   "after": "2026-10-19T00:18:00Z",
+   "after": null,
    "cause": "rate_limited",
    "count": 5,
    "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
    "duration_s": 44183,
    "end": "2026-10-19T17:15:26Z",
    "last_ts": "2026-10-19T10:31:56Z",
-   "max_s": 61046,
+   "max_s": 54611,
    "members": [
     {
      "end": "2026-10-19T10:31:46Z",
      "id": "ilmateenistus-prognoos-xml",
-     "max_s": 36826,
+     "max_s": 30391,
      "min_s": 0
     },
     {
      "end": "2026-10-19T10:31:46Z",
      "id": "ilmateenistus-hoiatused-xml",
-     "max_s": 36826,
+     "max_s": 30391,
      "min_s": 0
     },
     {
      "end": "2026-10-19T10:31:45Z",
      "id": "ilmateenistus-hoiatused-rss",
-     "max_s": 36825,
+     "max_s": 30390,
      "min_s": 0
     },
     {
      "end": "2026-10-19T17:15:26Z",
      "id": "kytus-monitoring",
-     "max_s": 61043,
+     "max_s": 54611,
      "min_s": 19970
     },
     {
      "end": "2026-10-19T17:15:26Z",
      "id": "proto-opendata",
-     "max_s": 61043,
+     "max_s": 54611,
      "min_s": 19968
     }
    ],
@@ -9453,60 +9645,202 @@
     "Probleemtooteregister"
    ],
    "verified": 0
-  },
-  {
-   "after": "2026-10-18T19:51:12Z",
-   "cause": "rate_limited",
-   "count": 1,
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 8140,
-   "end": "2026-10-19T00:18:03Z",
-   "last_ts": "2026-10-18T22:02:23Z",
-   "max_s": 16011,
-   "members": [
-    {
-     "end": "2026-10-19T00:18:03Z",
-     "id": "proto-opendata",
-     "max_s": 16011,
-     "min_s": 0
-    }
-   ],
-   "min_s": 0,
-   "start": "2026-10-18T22:02:23Z",
-   "systems": [
-    "Probleemtooteregister"
-   ],
-   "verified": 0
-  },
-  {
-   "after": null,
-   "cause": "rate_limited",
-   "count": 1,
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 7865,
-   "end": "2026-10-18T22:02:17Z",
-   "last_ts": "2026-10-18T19:51:12Z",
-   "max_s": 8644,
-   "members": [
-    {
-     "end": "2026-10-18T22:02:17Z",
-     "id": "kytus-monitoring",
-     "max_s": 8644,
-     "min_s": 0
-    }
-   ],
-   "min_s": 0,
-   "start": "2026-10-18T19:51:12Z",
-   "systems": [
-    "Kütuseseire"
-   ],
-   "verified": 0
   }
  ],
- "first_record": "2026-10-18T19:50:24Z",
- "generated_at": "2026-11-18T19:38:13Z",
- "incident_count": 344,
+ "first_record": "2026-10-19T04:58:30Z",
+ "generated_at": "2026-11-19T02:05:15Z",
+ "incident_count": 361,
  "incidents": [
+  {
+   "detail": "connection failed: The read operation timed out",
+   "duration_s": 47,
+   "end": null,
+   "id": "kliima-tund",
+   "name": "Kliima tunniandmed",
+   "start": "2026-11-19T02:04:28Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 53,
+   "end": null,
+   "id": "kliima-kuu",
+   "name": "Kliima kuu andmed",
+   "start": "2026-11-19T02:04:22Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 55,
+   "end": null,
+   "id": "kliima-paev-nimefilter",
+   "name": "Kliima ööpäeva andmed, Võru 2006 (like-filter ja sortimine)",
+   "start": "2026-11-19T02:04:20Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 58,
+   "end": null,
+   "id": "kliima-paev",
+   "name": "Kliima ööpäeva andmed, Ruhnu ja Kihnu õhuniiskus 2023",
+   "start": "2026-11-19T02:04:17Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "connection failed: The read operation timed out",
+   "duration_s": 65,
+   "end": null,
+   "id": "kliima-minut",
+   "name": "Kliima 10-minuti andmed",
+   "start": "2026-11-19T02:04:10Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 74,
+   "end": null,
+   "id": "kliima-jaam-vaatlus",
+   "name": "Kliima vaatlusjaamade metaandmed",
+   "start": "2026-11-19T02:04:01Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 76,
+   "end": null,
+   "id": "kliima-element",
+   "name": "Kliima elementide metaandmed",
+   "start": "2026-11-19T02:03:59Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 84,
+   "end": null,
+   "id": "keskkonnaseire",
+   "name": "Keskkonnaseire, programm PR0127 aastal 2021",
+   "start": "2026-11-19T02:03:51Z",
+   "system": "Keskkonnaseire",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 85,
+   "end": null,
+   "id": "hydroseire",
+   "name": "Hüdroloogiline seire, veetase 2023-01-02",
+   "start": "2026-11-19T02:03:50Z",
+   "system": "Hüdroloogia",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 86,
+   "end": null,
+   "id": "keskkonnaandmed-root",
+   "name": "Juur-URL, OpenAPI teenusekirjeldus",
+   "start": "2026-11-19T02:03:49Z",
+   "system": "Keskkonnaandmed",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1588,
+   "end": null,
+   "id": "f-kliima-tund",
+   "name": "Kliima: tunniandmed  Climate: hourly data",
+   "start": "2026-11-19T01:38:47Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1588,
+   "end": null,
+   "id": "f-kliima-paev",
+   "name": "Kliima: ööpäevaandmed Climate: daily data",
+   "start": "2026-11-19T01:38:47Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "connection failed: The read operation timed out",
+   "duration_s": 1599,
+   "end": null,
+   "id": "f-kliima-minut",
+   "name": "Kliima: 10-minuti andmed Climate: 10-minute data",
+   "start": "2026-11-19T01:38:36Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1605,
+   "end": null,
+   "id": "f-kliima-kuu",
+   "name": "Kliima: kuuandmed Climate: monthly data",
+   "start": "2026-11-19T01:38:30Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1606,
+   "end": null,
+   "id": "f-kliima-jaam-vaatlus",
+   "name": "Kliima: jaamade metaandmed ja elementide mõõtmisperioodid Climate: station metadata and element measurement periods",
+   "start": "2026-11-19T01:38:29Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1609,
+   "end": null,
+   "id": "f-kliima-element",
+   "name": "f_kliima_element",
+   "start": "2026-11-19T01:38:26Z",
+   "system": "Kliima",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1620,
+   "end": null,
+   "id": "f-keskkonnaseire",
+   "name": "Keskkonnaseire avaandmete andmeteenused",
+   "start": "2026-11-19T01:38:15Z",
+   "system": "Keskkonnaseire",
+   "worst": "down"
+  },
+  {
+   "detail": "http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null,\"hint\":null,\"message\":\"Timed out acquiring connection from connection pool.\"}",
+   "duration_s": 1833,
+   "end": null,
+   "id": "f-hydroseire",
+   "name": "Hüdroloogiliste seireandmete aegread",
+   "start": "2026-11-19T01:34:42Z",
+   "system": "Hüdroloogia",
+   "worst": "down"
+  },
+  {
+   "detail": "261/261 ei vasta: eelis-rahvalad (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-dok (http 504 Gateway Timeout — {\"code\":\"PGRST003\",\"details\":null), eelis-rahvalad-linnu",
+   "duration_s": 2084,
+   "end": null,
+   "id": "eelis",
+   "name": "EELIS andmestikud",
+   "start": "2026-11-19T01:30:31Z",
+   "system": "EELIS",
+   "worst": "down"
+  },
   {
    "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
    "duration_s": 15265,
@@ -11316,216 +11650,26 @@
    "start": "2026-11-01T09:45:41Z",
    "system": "Kütuseseire",
    "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25701,
-   "end": "2026-11-01T16:54:02Z",
-   "id": "kytus-monitoring",
-   "name": "Kütuseseire: seireandmed",
-   "start": "2026-11-01T09:45:41Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25701,
-   "end": "2026-11-01T16:54:02Z",
-   "id": "kytus-bunkering-company",
-   "name": "Kütuseseire: ettevõtted",
-   "start": "2026-11-01T09:45:41Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25556,
-   "end": "2026-11-01T16:51:33Z",
-   "id": "ilmateenistus-vaatlusandmed-xml",
-   "name": "Ilmateenistus: Eesti vaatlusandmed XML",
-   "start": "2026-11-01T09:45:37Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25554,
-   "end": "2026-11-01T16:51:31Z",
-   "id": "ilmateenistus-juur",
-   "name": "Ilmateenistus: teenuse juur",
-   "start": "2026-11-01T09:45:37Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25554,
-   "end": "2026-11-01T16:51:31Z",
-   "id": "ilmateenistus-hoiatused-xml",
-   "name": "Ilmateenistus: hoiatused XML",
-   "start": "2026-11-01T09:45:37Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 25554,
-   "end": "2026-11-01T16:51:31Z",
-   "id": "ilmateenistus-hoiatused-rss",
-   "name": "Ilmateenistus: hoiatuste RSS",
-   "start": "2026-11-01T09:45:37Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 12209,
-   "end": "2026-11-01T02:14:40Z",
-   "id": "kytus-monitoring",
-   "name": "Kütuseseire: seireandmed",
-   "start": "2026-10-31T22:51:11Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 62422,
-   "end": "2026-11-01T02:14:41Z",
-   "id": "pakis-opendata",
-   "name": "PAKIS: pakendijäätmete avaandmed",
-   "start": "2026-10-31T08:54:19Z",
-   "system": "Pakendiregister",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 38350,
-   "end": "2026-10-31T19:33:26Z",
-   "id": "ilmateenistus-vaatlusandmed-xml",
-   "name": "Ilmateenistus: Eesti vaatlusandmed XML",
-   "start": "2026-10-31T08:54:16Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 38350,
-   "end": "2026-10-31T19:33:26Z",
-   "id": "ilmateenistus-hoiatused-xml",
-   "name": "Ilmateenistus: hoiatused XML",
-   "start": "2026-10-31T08:54:16Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 38350,
-   "end": "2026-10-31T19:33:26Z",
-   "id": "ilmateenistus-hoiatused-rss",
-   "name": "Ilmateenistus: hoiatuste RSS",
-   "start": "2026-10-31T08:54:16Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 38351,
-   "end": "2026-10-31T19:33:26Z",
-   "id": "ilmateenistus-prognoos-xml",
-   "name": "Ilmateenistus: Eesti prognoos XML",
-   "start": "2026-10-31T08:54:15Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 85870,
-   "end": "2026-11-01T02:14:10Z",
-   "id": "proto-opendata",
-   "name": "PROTO: probleemtoodete avaandmed",
-   "start": "2026-10-31T02:23:00Z",
-   "system": "Probleemtooteregister",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 85901,
-   "end": "2026-11-01T02:14:40Z",
-   "id": "kytus-source-of-pollution",
-   "name": "Kütuseseire: heiteallikad",
-   "start": "2026-10-31T02:22:59Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 46626,
-   "end": "2026-10-31T15:20:02Z",
-   "id": "ilmateenistus-juur",
-   "name": "Ilmateenistus: teenuse juur",
-   "start": "2026-10-31T02:22:56Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 58863,
-   "end": "2026-10-31T15:20:06Z",
-   "id": "kytus-monitoring",
-   "name": "Kütuseseire: seireandmed",
-   "start": "2026-10-30T22:59:03Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 85898,
-   "end": "2026-10-31T22:50:41Z",
-   "id": "kytus-bunkering-company",
-   "name": "Kütuseseire: ettevõtted",
-   "start": "2026-10-30T22:59:03Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 14702,
-   "end": "2026-10-30T22:58:33Z",
-   "id": "kytus-source-of-pollution",
-   "name": "Kütuseseire: heiteallikad",
-   "start": "2026-10-30T18:53:31Z",
-   "system": "Kütuseseire",
-   "worst": "down"
-  },
-  {
-   "detail": "http 429 Too Many Requests — <!doctype html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if ",
-   "duration_s": 14703,
-   "end": "2026-10-30T22:58:31Z",
-   "id": "ilmateenistus-prognoos-xml",
-   "name": "Ilmateenistus: Eesti prognoos XML",
-   "start": "2026-10-30T18:53:28Z",
-   "system": "Ilmateenistus",
-   "worst": "down"
   }
  ],
  "interval_minutes": 30,
- "last_check": "2026-11-18T19:38:11Z",
+ "last_check": "2026-11-19T02:04:28Z",
  "outages_by_endpoint": [
   {
-   "count": 37,
+   "count": 36,
    "id": "proto-opendata",
    "name": "PROTO: probleemtoodete avaandmed",
-   "total_max_s": 1692649,
+   "total_max_s": 1670206,
    "total_min_s": 379787,
-   "total_s": 1066786
+   "total_s": 1058646
   },
   {
-   "count": 34,
+   "count": 33,
    "id": "kytus-monitoring",
    "name": "Kütuseseire: seireandmed",
-   "total_max_s": 1764440,
+   "total_max_s": 1749364,
    "total_min_s": 567603,
-   "total_s": 1200453
+   "total_s": 1192588
   },
   {
    "count": 30,
@@ -11547,7 +11691,7 @@
    "count": 26,
    "id": "ilmateenistus-hoiatused-rss",
    "name": "Ilmateenistus: hoiatuste RSS",
-   "total_max_s": 1229107,
+   "total_max_s": 1222672,
    "total_min_s": 196425,
    "total_s": 757709
   },
@@ -11555,7 +11699,7 @@
    "count": 26,
    "id": "ilmateenistus-prognoos-xml",
    "name": "Ilmateenistus: Eesti prognoos XML",
-   "total_max_s": 1159745,
+   "total_max_s": 1153310,
    "total_min_s": 138004,
    "total_s": 677066
   },
@@ -11571,7 +11715,7 @@
    "count": 24,
    "id": "ilmateenistus-hoiatused-xml",
    "name": "Ilmateenistus: hoiatused XML",
-   "total_max_s": 1165956,
+   "total_max_s": 1159521,
    "total_min_s": 217722,
    "total_s": 724424
   },
@@ -11594,10 +11738,10 @@
  ],
  "outages_by_system": [
   {
-   "affected_max_s": 2118898,
+   "affected_max_s": 2103822,
    "affected_min_s": 823570,
-   "affected_s": 1534063,
-   "count": 93,
+   "affected_s": 1526198,
+   "count": 92,
    "name": "Kütuseseire"
   },
   {
@@ -11608,46 +11752,46 @@
    "name": "Pakendiregister"
   },
   {
-   "affected_max_s": 1692649,
+   "affected_max_s": 1670206,
    "affected_min_s": 379787,
-   "affected_s": 1066786,
-   "count": 37,
+   "affected_s": 1058646,
+   "count": 36,
    "name": "Probleemtooteregister"
   },
   {
-   "affected_max_s": 1444791,
+   "affected_max_s": 1438356,
    "affected_min_s": 271604,
    "affected_s": 904031,
    "count": 112,
    "name": "Ilmateenistus"
   },
   {
-   "affected_max_s": 210136,
+   "affected_max_s": 233394,
    "affected_min_s": 0,
-   "affected_s": 112701,
-   "count": 5,
+   "affected_s": 114785,
+   "count": 6,
    "name": "EELIS"
   },
   {
-   "affected_max_s": 114171,
+   "affected_max_s": 137423,
    "affected_min_s": 0,
-   "affected_s": 57508,
-   "count": 39,
-   "name": "Kliima"
+   "affected_s": 59329,
+   "count": 8,
+   "name": "Hüdroloogia"
   },
   {
-   "affected_max_s": 114168,
+   "affected_max_s": 137418,
    "affected_min_s": 0,
-   "affected_s": 57505,
-   "count": 6,
+   "affected_s": 59125,
+   "count": 8,
    "name": "Keskkonnaseire"
   },
   {
-   "affected_max_s": 114170,
+   "affected_max_s": 137421,
    "affected_min_s": 0,
-   "affected_s": 57496,
-   "count": 6,
-   "name": "Hüdroloogia"
+   "affected_s": 59117,
+   "count": 52,
+   "name": "Kliima"
   },
   {
    "affected_max_s": 114093,
@@ -11657,10 +11801,10 @@
    "name": "KAIA"
   },
   {
-   "affected_max_s": 114092,
+   "affected_max_s": 137317,
    "affected_min_s": 0,
-   "affected_s": 57052,
-   "count": 3,
+   "affected_s": 57138,
+   "count": 4,
    "name": "Keskkonnaandmed"
   },
   {
@@ -11673,14 +11817,14 @@
  ],
  "systems": [
   {
-   "avail_24h": 100.0,
+   "avail_24h": 75.0,
    "checks_24h": 4,
    "description": "Eesti Looduse Infosüsteemi andmed: kaitsealad, kaitstavad loodusobjektid ja nendega seotud dokumendid ning õiguslikud alused. Kasutatakse looduskaitse korralduses ja planeerimisel.",
    "endpoints": 1,
    "name": "EELIS",
-   "ok": 1,
-   "ok_24h": 4,
-   "problem": 0
+   "ok": 0,
+   "ok_24h": 3,
+   "problem": 1
   },
   {
    "avail_24h": 100.0,
@@ -11693,14 +11837,14 @@
    "problem": 0
   },
   {
-   "avail_24h": 100.0,
+   "avail_24h": 75.0,
    "checks_24h": 8,
    "description": "Hüdroloogilise seire tunniandmed: veetasemed ja muud veekogude näitajad jõgedel ja rannikumeres, koos mõõtejaamade asukohtadega. Kasutatakse veeolukorra jälgimiseks ja veemajanduses.",
    "endpoints": 2,
    "name": "Hüdroloogia",
-   "ok": 2,
-   "ok_24h": 8,
-   "problem": 0
+   "ok": 0,
+   "ok_24h": 6,
+   "problem": 2
   },
   {
    "avail_24h": 100.0,
@@ -11723,24 +11867,24 @@
    "problem": 0
   },
   {
-   "avail_24h": 100.0,
+   "avail_24h": 75.0,
    "checks_24h": 4,
    "description": "Keskkonna- ja ilmavaldkonna andmeteenuste keskkonna juurteenus. See loetleb kõik saadaolevad andmestikud ja nende kuju, mistõttu on see esimene koht, kust arendaja alustab. Kui see teenus ei vasta, ei ole ka ülejäänud andmeteenused leitavad.",
    "endpoints": 1,
    "name": "Keskkonnaandmed",
-   "ok": 1,
-   "ok_24h": 4,
-   "problem": 0
+   "ok": 0,
+   "ok_24h": 3,
+   "problem": 1
   },
   {
-   "avail_24h": 100.0,
+   "avail_24h": 75.0,
    "checks_24h": 8,
    "description": "Riikliku keskkonnaseire mõõtmistulemused seireprogrammide ja näitajate kaupa. Kasutatakse keskkonnaseisundi hindamisel ja aruandluses.",
    "endpoints": 2,
    "name": "Keskkonnaseire",
-   "ok": 2,
-   "ok_24h": 8,
-   "problem": 0
+   "ok": 0,
+   "ok_24h": 6,
+   "problem": 2
   },
   {
    "avail_24h": 100.0,
@@ -11753,14 +11897,14 @@
    "problem": 0
   },
   {
-   "avail_24h": 100.0,
+   "avail_24h": 75.0,
    "checks_24h": 52,
    "description": "Ilmajaamade mõõtmisandmed kuu, ööpäeva, tunni ja 10 minuti täpsusega, koos jaamade ja mõõdetavate suuruste kirjeldustega. Neid andmeid kasutatakse kliimastatistikas, aruandluses ja uuringutes.",
    "endpoints": 13,
    "name": "Kliima",
-   "ok": 13,
-   "ok_24h": 52,
-   "problem": 0
+   "ok": 0,
+   "ok_24h": 39,
+   "problem": 13
   },
   {
    "avail_24h": 100.0,
@@ -11794,8 +11938,9 @@
   }
  ],
  "totals": {
+  "down": 19,
   "endpoints": 42,
-  "ok": 42,
+  "ok": 23,
   "unverified": 27
  },
  "window_days": 31
