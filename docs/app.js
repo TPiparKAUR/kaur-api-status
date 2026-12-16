@@ -1198,7 +1198,16 @@ function renderHealth(data) {
   const stale = ageMin != null && ageMin > 2 * Math.max(nominal, cadence?.median_gap_minutes || 0);
 
   const lines = [];
-  if (sparse) {
+  // Fewer than four runs in seven days is not "no news": the cadence line used
+  // to vanish here, leaving only "viimane kontroll alla minuti tagasi" — a
+  // reassuring sentence over a silent gap. Say the gap is there.
+  if (!cadence) {
+    lines.push([
+      "strong",
+      "Viimase 7 päeva jooksul on alla nelja kontrollimiskorra.",
+      " Seire võis seisma jääda; enne kui järeldusi teed, vaata GitHubi ajastatud käivitusi.",
+    ]);
+  } else if (sparse) {
     const share = cadence.expected_runs ? Math.round((100 * cadence.runs) / cadence.expected_runs) : null;
     lines.push(
       [
@@ -1234,7 +1243,7 @@ function renderHealth(data) {
       return para;
     }),
   );
-  box.classList.toggle("warn", Boolean(sparse || stale));
+  box.classList.toggle("warn", Boolean(!cadence || sparse || stale));
   box.hidden = lines.length === 0;
 }
 
