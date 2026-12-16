@@ -216,8 +216,9 @@ h3 {
 }
 .card h3 {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.25rem 0.6rem;
 }
 .card p {
   margin: 0;
@@ -256,6 +257,9 @@ h3 {
    is not a lesser severity. Only the word changes, from "Maas" to "Piiratud
    (429)", because the service is answering and refusing, not unreachable. */
 .chip.limited::before { background: var(--critical); }
+/* Answering now, but failed a check earlier in the 24 h window: the warning
+   dot, and the word says why — never a green "Korras" beside a lower figure. */
+.chip.recovered::before { background: var(--warning); }
 .chip.unknown::before,
 .chip.unchecked::before { background: var(--muted); }
 

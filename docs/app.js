@@ -12,13 +12,14 @@ const STATUS_WORD = {
   limited: "Piiratud (429)",
   unknown: "Teadmata",
   unchecked: "Kontrollimata",
+  recovered: "Korras, 24 h katkestusi",
 };
 
 /* Sorting the status column by name would put "Häire" before "Maas" and bury
  * the thing an operator opened the page for. Ascending is worst-first.
  * "limited" sits with "down" (same tier, not a lesser problem — it still
  * fails every request a client makes) rather than getting its own rank. */
-const SEVERITY = { down: 0, limited: 0, degraded: 1, unknown: 2, unchecked: 3, ok: 4 };
+const SEVERITY = { down: 0, limited: 0, degraded: 1, unknown: 2, unchecked: 3, recovered: 4, ok: 5 };
 
 /* A record logged as "down" with HTTP 429 is not the service being unreachable
  * — it is the service answering and refusing this client, which nine
@@ -32,6 +33,30 @@ const SEVERITY = { down: 0, limited: 0, degraded: 1, unknown: 2, unchecked: 3, o
  * versioned decision and not this one. */
 function displayStatus(status, http) {
   return status === "down" && http === 429 ? "limited" : status;
+}
+
+/* "Korras" describes the latest check only. A unit that failed earlier in the
+ * day and passed the last check used to read "Korras" beside a 24 h figure of
+ * 75 %, and the table said "probleeme ei ole" — two statements about the same
+ * day that disagreed. It now gets its own state, so the status word and the
+ * number cannot contradict each other. Only a real failed check in the 24 h
+ * window qualifies; no threshold is implied. */
+function currentState(item) {
+  const status = displayStatus(item.status, item.http);
+  if (status === "ok" && item.checks_24h > 0 && item.avail_24h != null && item.avail_24h < 100) {
+    return "recovered";
+  }
+  return status;
+}
+
+/* A card shows its worst member, not a hard-coded word. Before this, every
+ * card said "Korras" unless some member was down, so a service with a failed
+ * check today could sit under a green-sounding word with no hint why. */
+function systemState(members) {
+  if (!members.length) return "unchecked";
+  return members.map(currentState).reduce((worst, state) =>
+    (SEVERITY[state] ?? 9) < (SEVERITY[worst] ?? 9) ? state : worst,
+  );
 }
 
 /* Day-cell colour bands for the history strip. These are a presentation
@@ -346,11 +371,15 @@ function renderTiles(data) {
   const t = data.totals || {};
   const a = data.availability || {};
   const problem = (t.down || 0) + (t.degraded || 0);
+  const recovered = rows.filter((r) => r.state === "recovered").length;
+  const parts = [];
+  if (problem) parts.push(`${problem} otspunkti vajab tähelepanu`);
+  if (recovered) parts.push(`${recovered} korras, kuid 24 h oli katkestusi`);
   const tiles = [
     {
       label: "Teenused korras",
       value: `${t.ok || 0} / ${t.endpoints || 0}`,
-      sub: problem ? `${problem} otspunkti vajab tähelepanu` : "Kõik jälgitavad otspunktid vastavad",
+      sub: parts.length ? parts.join(" · ") : "Kõik jälgitavad otspunktid vastavad praegu",
     },
     {
       label: "Kättesaadavus 24 h",
@@ -404,7 +433,7 @@ function renderSystems(data) {
 
       const title = document.createElement("h3");
       title.textContent = system.name;
-      title.append(chip(system.problem ? "down" : system.ok ? "ok" : "unchecked"));
+      title.append(chip(systemState(rows.filter((r) => r.system === system.name))));
 
       const text = document.createElement("p");
       text.textContent = system.description || "Kirjeldus puudub.";
@@ -518,9 +547,11 @@ function decorate(data) {
     const ok = days.ok || dates.map(() => 0);
     const p50 = days.p50_ms || dates.map(() => null);
     const recent = [...p50].reverse().find((value) => value != null);
+    const state = currentState(endpoint);
     return {
       ...endpoint,
-      severity: SEVERITY[endpoint.status] ?? 9,
+      state,
+      severity: SEVERITY[state] ?? 9,
       avail_window: share(sum(ok), sum(checks)),
       p50_last: recent == null ? null : recent,
       _checks: checks,
@@ -535,7 +566,7 @@ function filtered(data) {
   const needle = $("filter-text").value.trim().toLowerCase();
   const system = $("filter-system").value;
   return rows.filter((item) => {
-    if (!showAll && item.status === "ok") return false;
+    if (!showAll && item.state === "ok") return false;
     if (system && item.system !== system) return false;
     if (needle && !`${item.name} ${item.id}`.toLowerCase().includes(needle)) return false;
     return true;
@@ -555,8 +586,8 @@ function renderEndpoints(data) {
     : showAll
       ? `Kõik ${all.length} otspunkti.`
       : shown.length
-        ? `Näidatakse ${shown.length} otspunkti, mis ei ole korras.`
-        : `Kõik ${all.length} otspunkti on korras — probleeme ei ole.`;
+        ? `Näidatakse ${shown.length} otspunkti, mis praegu ei vasta või mille 24 h kohta on katkestusi.`
+        : `Kõik ${all.length} otspunkti vastavad praegu ja 24 h jooksul katkestusi ei olnud.`;
 
   const allDates = data.chart_dates || [];
   const start = rangeStart(allDates.length);
@@ -610,7 +641,7 @@ function renderEndpoints(data) {
       system.textContent = item.system;
 
       const status = document.createElement("td");
-      status.append(chip(displayStatus(item.status, item.http)));
+      status.append(chip(item.state));
 
       const response = document.createElement("td");
       response.className = "num";
